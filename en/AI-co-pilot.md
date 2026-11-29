@@ -1,0 +1,115 @@
+**AI co-pilot** opens a chat. Describe the process, and the co-pilot draws it in the editor. It also edits the open diagram, colors it, tidies it up and checks it. Everything can be retouched by hand afterwards.
+
+![The AI co-pilot draws an online order process with two pools and four lanes](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/docs/demo.gif)
+
+*A request in plain language, and the diagram builds itself in the editor.*
+
+*Online version:*
+
+It works with your API key, entered in **Options**, or with your own AI agent through MCP (see below).
+
+<a id="active-ai"></a>
+## API key or MCP agent: one AI at a time
+
+The **AI co-pilot** works in two ways, picked at the top of its panel, on the **Works with** line:
+
+- **API key**: an AI model called with your key (or the server models). You write in the panel.
+- **MCP agent**: your own AI agent, installed on your computer, works on the diagram through MCP. You talk to it in its own window; the panel then shows the connection state ("MCP: ready", then the agent's name) and, on a click, the steps to connect it.
+
+Only one way acts at a time: with the agent, the panel's chat and the co-pilot functions of the Expert menu are turned off; with the API key, the agent gets a message asking it to have this choice changed. Two AIs therefore never edit the diagram at the same time. The browser remembers the choice.
+
+*Online version:*
+
+Default: **API key**. Turning on **Local agent** in the connection window switches to the agent.
+
+*Docker version:*
+
+Default: **MCP agent**. With the [headless mode](Docker-version-and-its-MCP-server#without-browser), picking **API key** in your tab sends the agent to the invisible tab: the co-pilot works on your diagram, the agent on its own, saved in **My diagrams**.
+
+![AI co-pilot panel, Works with line: API key or MCP agent. MCP agent is picked: the panel explains that the agent works from its own window and shows the MCP state: Claude Code.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-ia-active.webp)
+
+*MCP agent picked: the panel shows the connected agent.*
+
+## 1. Choose an LLM provider
+
+*Online version:*
+
+Open **Options** and choose a provider, with your own API key:
+
+*Docker version:*
+
+Open **Options**. If the administrator set keys on the server (compose variables), **Server models** is the only choice: entering keys in the browser is turned off, and the server refuses any key sent by a page. There is nothing to enter: select the model. The administrator can turn key entry back on with `BROWSER_KEYS=on`.
+
+![Co-pilot options window: Provider Server models, greyed out, with the note that API keys are provided by the server and entering keys in the browser is turned off, then the choice of the Claude Opus 5.5 model.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-options-cles-serveur.webp)
+
+*Options when the server provides the keys.*
+
+Without a key on the server, choose a provider and paste your API key:
+
+| Provider | What to know |
+| --- | --- |
+| Anthropic (Claude) | The simplest in this version: create a key at [console.anthropic.com](https://console.anthropic.com). Claude models also read images and PDFs. |
+| OpenAI | Create a key at [platform.openai.com](https://platform.openai.com). OpenAI does not always accept calls made from a web page: if "Test" fails, this provider will not work here. |
+| Mistral | Create a key at [console.mistral.ai](https://console.mistral.ai). Calls go straight from this page. For processing in the European Union, change the address to `https://api.eu.mistral.ai/v1` (billed 10% more). Mistral Large and Mistral Small also read images. PDFs go through Mistral's document API: this has not been checked with a real key yet, feedback welcome. |
+| xAI (Grok) | Create a key at [console.x.ai](https://console.x.ai). Calls go straight from this page. Grok reads PNG and JPEG images, not PDF files. Its models always think before answering, which makes them slower. |
+| Ollama | Free models, on your own computer. Ollama must be started with the `OLLAMA_ORIGINS` variable set to this site's address (Options gives you the exact value). Pick a model that supports tool calls. |
+| OpenAI-compatible | LiteLLM, LM Studio, vLLM… The server must use https (or localhost) and allow this site's address in its CORS setting. |
+| Anthropic (Claude) | Create a key at [console.anthropic.com](https://console.anthropic.com). Claude models also read images and PDFs. |
+| OpenAI | Create a key at [platform.openai.com](https://platform.openai.com). |
+| Mistral | Create a key at [console.mistral.ai](https://console.mistral.ai). For processing in the European Union, change the address to `https://api.eu.mistral.ai/v1` (billed 10% more). Mistral Large and Mistral Small also read images. PDFs go through Mistral's document API: this has not been checked with a real key yet, feedback welcome. |
+| xAI (Grok) | Create a key at [console.x.ai](https://console.x.ai). Grok reads PNG and JPEG images, not PDF files. Its models always think before answering, which makes them slower. |
+| Ollama | Free models, on your own machine. Enter its address as the server sees it: if it runs in Docker, try `http://host.docker.internal:11434/v1`. Pick a model that supports tool calls. |
+| OpenAI-compatible | LiteLLM, LM Studio, vLLM… Enter the address as the server sees it. |
+
+Paste the key, click **Test**, then pick the model in the list that fills in. Switching providers keeps the other keys.
+
+![Co-pilot options window with the Mistral provider chosen: address, empty API key, models, Test and List models buttons.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-options.webp)
+
+*Co-pilot options: Mistral chosen, waiting for the key.*
+
+## 2. Describe the process
+
+Write as you would to a colleague: who does what, in what order, with which decisions.
+
+> [!NOTE]
+> "Draw the handling of an expense claim. The employee enters it, their manager approves or rejects it. Above €500, accounting approves it too. Once approved, it is refunded within 5 days. One lane per actor."
+
+Then ask for changes ("add a reminder if the manager does not answer within 3 days"), or make them yourself. <kbd>Ctrl</kbd>+<kbd>Enter</kbd> sends, **Stop** interrupts, **New chat** starts over without touching the diagram.
+
+**Dictate** transcribes your voice into the input box, on your device: nothing leaves before **Send**. Chrome or Edge 139, or Firefox 160, on a computer; elsewhere, the button does not appear. While it listens, the button turns red, and a level meter shows the level and the name of the microphone, computed in the page.
+
+## 3. Start from a file
+
+Paste, drop or attach with the paperclip a whiteboard photo, a procedure, a spreadsheet or emails, up to five files per message.
+
+- **Images and PDFs** go to the model as they are. Claude reads both. Elsewhere it depends on the provider and model, and the co-pilot says so if it cannot read them.
+- **Word, Excel, PowerPoint, OpenDocument, text, CSV, .eml emails** are read in the browser: only their text is sent. Images, SmartArt and speaker notes are skipped. For a process drawn as a picture, attach a screenshot instead.
+
+A message holds up to 100,000 characters, files included.
+
+## 4. Color and format
+
+> [!NOTE]
+> "One color per actor, in pale tones. The rejection path in red, and accounting's tasks in bold."
+
+![Expense claim process in three lanes colored by the co-pilot: pale blue for the employee, orange for the manager, green for accounting. The refusal flow and the Claim refused event are red, and the Reimburse task is dark green with bold white text.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-ia-couleurs.webp)
+
+*An expense report colored by the co-pilot: one shade per actor, the rejection in red, and white text picked automatically on the dark green.*
+
+The co-pilot uses the same settings as the Style group, and each request undoes in one step.
+
+## See what the co-pilot changed
+
+Shapes the co-pilot added get a magenta outline, shapes it changed a dashed one. A pill at the top of the canvas keeps count ("AI: 2 added, 1 changed"). On that pill:
+
+- **Before / after** compares with the state before the answer (see [Compare two versions](Open,-import,-export-(XML,-SVG,-PNG,-PDF)#compare));
+- **Undo** reverts the whole answer at once, after confirmation if you edited in between;
+- the cross clears the marking, which never appears in exports.
+
+## What it costs (API tokens)
+
+The editor is free. The provider bills the calls to your account, and each message sends the whole diagram. With Ollama, nothing to pay. Set a spending cap in the provider's console.
+
+---
+
+<sub>Page generated from the editor's help (v1.4.7). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

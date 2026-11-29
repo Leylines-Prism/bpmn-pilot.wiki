@@ -1,0 +1,26 @@
+*Version en ligne :*
+
+Votre clé ne passe ni par ce site ni par son hébergeur : elle part du navigateur directement chez le fournisseur. La case **Se souvenir des clés API sur votre appareil**, dans Options, décide où elle est gardée :
+
+*Version Docker :*
+
+Le plus sûr est de régler les clés sur le serveur (voir le [README](https://github.com/Leylines-Prism/bpmn-pilot#readme)) : elles n'arrivent jamais au navigateur. Dès qu'une clé est réglée sur le serveur, la saisie dans Options est coupée (`BROWSER_KEYS`). Sinon, une clé saisie dans Options passe par votre serveur sans y être enregistrée. Dans le navigateur, la case **Se souvenir des clés API sur votre appareil** décide où elle est gardée :
+
+| Case | Où est la clé | Jusqu'à quand |
+| --- | --- | --- |
+| Décochée (par défaut) | Stockage de session de l'onglet | Elle s'efface à la fermeture de l'onglet |
+| Cochée | Stockage local du navigateur | Elle reste jusqu'au clic sur **Effacer les clés API** |
+
+La page n'exécute aucun script venu d'ailleurs. Une extension de navigateur malveillante, ou quelqu'un sur votre session, peut en revanche lire une clé gardée dans le navigateur.
+
+> [!WARNING]
+> Sur un ordinateur partagé, laissez la case décochée et fermez l'onglet en partant.
+
+> [!NOTE]
+> **Usage responsable**
+>
+> Créez une clé réservée à cet éditeur, à durée courte et avec un plafond de dépense. En cas de fuite, elle ne sert qu'ici et se révoque sans toucher au reste.
+
+---
+
+<sub>Page générée depuis l'aide de l'éditeur (v1.4.7). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

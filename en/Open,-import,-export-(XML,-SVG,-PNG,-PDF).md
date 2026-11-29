@@ -1,0 +1,131 @@
+## Open
+
+**Open** reads a .bpmn, .xml or encrypted file, a table of steps, a workshop grid or a Mermaid flowchart, picked or dropped on the page. **Paste XML…**, in the same menu, takes BPMN XML copied from another tool or from an AI answer. Files from Camunda, Bizagi or Signavio are read, and their layout is computed if they lack one. What is specific to BPMN-Pilot (probabilities, sub-levels, AI agent steps…) is ignored without error by other tools and kept when they save the file again. If the open diagram is not empty, you confirm before it is replaced.
+
+<a id="from-table"></a>
+## Create from a table (no AI)
+
+**From a table…** turns a list of steps into a diagram. Paste the rows copied from Excel, header included, or pick a .csv, .tsv or .xlsx file. Nothing leaves the page. A preview counts steps, links, decisions and lanes, and flags errors before creating anything.
+
+| Column | Content |
+| --- | --- |
+| ID | The step identifier. Without this column, the rows follow one another in order. |
+| Description | The step label, the only required column. A label ending with "?" becomes a decision. |
+| Next step ID | The IDs of the next steps, comma-separated. Several IDs after a decision give its branches. |
+| Connector label | The labels of the outgoing flows, in the same order ("Yes,No"). |
+| Shape type | Start, End, Decision, Parallel, User, Service, Manual, Send, Receive, Timer, Subprocess… Empty: a task. |
+| Function | The role or department: one lane per value. |
+| Assigned to, Systems, Accountable, Consulted, Informed, Notes | Optional: they fill the [fields of the same name](Process-panel#responsibilities) and the documentation of the activity. |
+| Risks, Controls, Requirements | Optional, for [Expert mode](Risks,-controls-and-requirements-(compliance)): several values in one cell, separated by semicolons or line breaks. |
+
+Visio Data Visualizer headers and What / Who / How columns are recognized. **Template (.xlsx)** gives a workbook to fill in. The editor adds the missing start, end and joins.
+
+![Create a process from a table window: six rows pasted from Excel with the columns ID, Description, Next step ID, Connector label, Shape type and Function, and the preview: 6 steps, 6 links, 1 decision, 4 lanes.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-depuis-tableau.webp)
+
+*Six rows pasted from Excel, and the preview before creation.*
+
+<a id="roles-grid"></a>
+## Roles × tasks grid (workshop)
+
+**Roles × tasks grid…**: roles in columns, tasks in rows. Click the cell of the role that does each task. A task ending with "?" becomes a decision. **Continue in the table…** moves to the previous window to add branches or types.
+
+![Roles × tasks grid window: three roles in columns (Employee, Manager, Accounting) and four tasks, each checked in the column of its role, including the decision Approve?.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-grille-roles.webp)
+
+*Four tasks shared between three roles, including a decision.*
+
+<a id="from-mermaid"></a>
+## Create from Mermaid (no AI)
+
+**From Mermaid…** converts a [Mermaid](https://mermaid.js.org/syntax/flowchart.html) flowchart (`flowchart` or `graph`) into a BPMN process, laid out automatically. Paste the text, or pick a .mmd, .mermaid or .md file (first ````mermaid` block). Nothing leaves the page. A preview counts the elements and lists line by line what is ignored. Mermaid text pasted into **Paste XML…**, or a .mmd file dropped on the page, opens the same window.
+
+<table><thead><tr><th>Mermaid</th><th>BPMN</th></tr></thead><tbody><tr><td><code>A[text]</code>, <code>A(text)</code> and shapes without an equivalent</td><td>Task</td></tr><tr><td><code>A{text}</code></td><td>Exclusive gateway. The labels of its outgoing links (<code>-->|yes|</code> or <code>-- yes --></code>) become the branch conditions</td></tr><tr><td><code>A((text))</code>, <code>A([text])</code></td><td>Start event without incoming link, end event without outgoing link, intermediate event otherwise</td></tr><tr><td><code>A(((text)))</code></td><td>End event</td></tr><tr><td><code>A[[text]]</code></td><td>Call activity, to link later to a <a href="Multi-level-map-(call-activity)">sub-level</a></td></tr><tr><td><code>A[(text)]</code>, <code>A[/text/]</code></td><td>Data store, data object, linked to the task by an association</td></tr><tr><td><code>@{ shape: fork }</code>, <code>@{ shape: delay }</code>, <code>@{ shape: comment }</code></td><td>Parallel gateway, timer event, annotation</td></tr><tr><td><code>subgraph Sales … end</code></td><td>One lane per subgraph, or an expanded subprocess if you tick <strong>Subgraphs are steps</strong></td></tr></tbody></table>
+
+A step with several outgoing links gets a gateway: exclusive if the links are labelled, parallel otherwise. Missing starts, ends and joins are added. Styles, clicks and the direction are ignored. Mermaid expresses neither pools, nor messages, nor task types: complete them by hand or with the [AI co-pilot](AI-co-pilot). Other Mermaid diagrams (sequence, state…) are rejected.
+
+![Create a process from Mermaid window: a flowchart with two subgraphs Sales and Warehouse, a decision In stock? and a data store, and the preview: 3 tasks, 2 gateways, 2 events, 1 data item, 2 lanes.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-depuis-mermaid.webp)
+
+*The example flowchart, and the preview before creation.*
+
+![The process created: two lanes Sales and Warehouse, the event Order received, the gateway In stock? with its yes and no branches, the call activity Order from the supplier, a join, the tasks Pack the order and Ship, the Inventory store and the end Delivered.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-mermaid-resultat.webp)
+
+*The diagram created and laid out, ready to complete.*
+
+<a id="compare"></a>
+## Compare two versions (diff)
+
+**Compare with a file…**, or **Before / after** on the co-pilot pill, shows the old version on the left and the open one on the right. Green for added, red for removed, orange for changed, blue (on request) for what only moved. A click in the list centers both views on the element.
+
+![Before and after window: the diagram before the co-pilot on the left, the current diagram on the right, with an added element in green, a removed one in red, a changed one in orange, and the list of differences.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-avant-apres.webp)
+
+*The Before and after window, opened from the co-pilot's pill.*
+
+## Export
+
+| Format | Use it to |
+| --- | --- |
+| File export: .bpmn | Keep the diagram, reopen it here or in another BPMN tool |
+| File export: .xml | The same content, for tools that expect the .xml extension |
+| File export: Encrypted… | Send a sensitive process: the file is encrypted with a password (see below) |
+| BPMN for Camunda: 8 or 7 | In Expert mode: a file ready for the engine, see [Export for Camunda](Export-for-Camunda-(8-and-7)) |
+| Diagram export: SVG | A sharp image at any size, for the web or a drawing program |
+| Diagram export: PNG | An image to paste into a document, an email or a slide |
+| Diagram export: PDF | Send or archive the diagram |
+| Procedure sheets (PDF, Markdown or Word) | One sheet per activity, in the order of the flow, with its documentation, assignee, systems and RACI (see [Documenting elements](Documenting-elements-(bpmn-documentation))). The Word document can then be edited like any other. |
+| Documentation page (HTML) | A single page, to open in any browser: the diagram, where a click on an element opens its sheet, then all the sheets (see [below](Open,-import,-export-(XML,-SVG,-PNG,-PDF)#documentation-page)) |
+| RACI matrix (Excel) | A workbook: one row per activity, one column per role, and the letters R, A, C, I (see [Responsibilities](Process-panel#responsibilities)) |
+| User stories (Markdown) | In Expert mode: the user stories and acceptance criteria of each activity, see [User stories](User-stories-and-acceptance-criteria) |
+| Code to copy: XML… | Copy the code to paste it elsewhere, or download it |
+| Code to copy: Mermaid… | The diagram as a Mermaid flowchart, to paste into a README or a wiki that displays Mermaid (GitHub, GitLab…). **Copy for a README** wraps it in a ````mermaid` block. Positions, colors and detailed types have no equivalent |
+| Print… | Print the diagram alone, without the editor around it: it fits on one page, and the orientation follows its shape |
+
+![Export menu open in Expert mode: Destination, File export in .bpmn, .xml or encrypted, BPMN for Camunda 8 and 7, Diagram export in SVG, PNG or PDF, Procedure sheets in PDF, Markdown and Word, Documentation page (HTML), RACI matrix (Excel), User stories (Markdown), Code to copy in XML or Mermaid, Print.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-menu-exporter.webp)
+
+*The Export menu, in Expert mode.*
+
+*Online version:*
+
+In the Docker version, the menu starts with a **Destination**: download, server or both.
+
+*Docker version:*
+
+The menu starts with a **Destination**: **Download**, **Server** (see [Your files in the Docker version](Docker-version-and-its-MCP-server)) or **Both**. The browser remembers the choice.
+
+The [process report](Process-report) and .dmn files are in the [Expert mode](Turn-on-Expert-mode) part.
+
+<a id="documentation-page"></a>
+## Documentation page (HTML)
+
+**Documentation page (HTML)** produces a single .html file, readable without BPMN-Pilot and offline: attach it to an email or put it on an intranet. A click on an element of the diagram opens its sheet. All the sheets follow, in flow order. The page loads nothing from outside and prints with its sheets.
+
+![Documentation page open in a browser: the title Internal purchase, the diagram, the task Check the budget highlighted and its sheet on the right with its lane, what comes before and next, its documentation and its user stories.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-page-documentation.webp)
+
+*The documentation page, with the sheet of Check the budget open.*
+
+## Exports asked of the AI
+
+"Export the diagram to PDF": the co-pilot or an MCP agent produces the same file as the menu, including process report, procedure sheets, documentation page, RACI matrix, user stories, decisions (.dmn) and BPMN for Camunda 8 or 7, even with the module off. An agent can ask for the document in English or French. Only the encrypted file stays manual: the password never goes through the AI. It only downloads after a click on **Download**, in the banner at the bottom of the canvas.
+
+![Banner at the bottom of the canvas: AI exported Leave request.pdf, with a Download button and a cross to close it.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-export-ia.webp)
+
+*The banner that follows an export asked of the AI.*
+
+*Docker version:*
+
+The file also lands in the server's exports folder, without overwriting an existing file.
+
+<a id="encrypted-file"></a>
+## Encrypted file (AES-256)
+
+**Encrypted…**, under **File export**, asks for a password of at least 8 characters and downloads a .bpmn.enc file encrypted in the browser (AES-256-GCM, PBKDF2-SHA-256 key, 600,000 iterations). The password is stored nowhere: lose it, and the file is lost. Send it through another channel. Only BPMN-Pilot reopens this file, without keeping it in autosave.
+
+![Encrypted .bpmn file window: explanation of the encryption, Password and Confirm the password fields, Cancel and Encrypt and save buttons.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-mot-de-passe.webp)
+
+*The password window, before saving.*
+
+## Print
+
+**Print…** prints the diagram alone on one page, landscape or portrait depending on its shape. For a very long process, prefer PDF or SVG.
+
+---
+
+<sub>Page generated from the editor's help (v1.4.7). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
