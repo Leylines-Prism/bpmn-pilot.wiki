@@ -1,6 +1,6 @@
 **Présentation**, en haut à droite du canevas à côté de la minicarte, affiche le schéma seul, en plein écran et en lecture seule. Glisser pour se déplacer, <kbd>Ctrl</kbd>+molette ou <kbd>+</kbd> et <kbd>−</kbd> pour zoomer, <kbd>0</kbd> pour ajuster à l'écran. Un clic sur un élément montre sa [fiche](Documenter-les-éléments-(bpmn-documentation)), <kbd>D</kbd> coupe les fiches. En mode Expert, la simulation de jetons s'y lance aussi. <kbd>Échap</kbd> revient à l'éditeur.
 
-![Le processus d'achat en mode Présentation : zoom, déplacement, ajustement, puis un jeton qui circule à 2×](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/docs/presentation.fr.gif)
+![Le processus d'achat en mode Présentation : zoom, déplacement, ajustement, puis un jeton qui circule à 2×](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/docs/presentation.fr.gif)
 
 *Zoom, déplacement, ajustement à la fenêtre, puis une simulation à 2×.*
 
@@ -15,14 +15,14 @@
 
 Les choix sont retenus dans ce navigateur. Sur écran tactile, le laser et l'onde suivent le doigt.
 
-![Le processus d'achat en présentation : le pointeur laser suit le flux, une onde à chaque clic, puis la surbrillance allume tour à tour une tâche, une passerelle et leurs flux. Le menu Pointeur s'ouvre, puis le curseur et la barre s'effacent à l'arrêt.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/docs/presentation-pointer.fr.gif)
+![Le processus d'achat en présentation : le pointeur laser suit le flux, une onde à chaque clic, puis la surbrillance allume tour à tour une tâche, une passerelle et leurs flux. Le menu Pointeur s'ouvre, puis le curseur et la barre s'effacent à l'arrêt.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/docs/presentation-pointer.fr.gif)
 
 *Le laser et l'onde au clic, la touche 2 pour la surbrillance, puis la barre qui s'efface à l'arrêt.*
 
-![Le menu Pointeur ouvert en présentation, quatre interrupteurs actifs. La tâche Valider en comité et ses flux en rouge orangé, le reste pâli, avec la traînée du pointeur laser.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/fr-presentation-pointeur.webp)
+![Le menu Pointeur ouvert en présentation, quatre interrupteurs actifs. La tâche Valider en comité et ses flux en rouge orangé, le reste pâli, avec la traînée du pointeur laser.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/fr-presentation-pointeur.webp)
 
 *Le menu Pointeur, avec le laser et la surbrillance sur une tâche.*
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.4.7). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.4.8). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

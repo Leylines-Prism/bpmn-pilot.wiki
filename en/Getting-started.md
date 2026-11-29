@@ -1,6 +1,6 @@
 A new diagram already holds a start, a task and an end. Build on them, or delete them.
 
-![The editor with an expense claim process: the palette on the left, the canvas, and the AI co-pilot panel open on the right.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-editeur.webp)
+![The editor with an expense claim process: the palette on the left, the canvas, and the AI co-pilot panel open on the right.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-editeur.webp)
 
 *The editor, with the AI co-pilot panel open on the right. The Process panel is hidden here.*
 
@@ -30,10 +30,10 @@ In draw.io, Lucidchart or Visio, a shape means whatever its author meant. In BPM
 > [!NOTE]
 > No account. Your diagrams stay in your browser, or on your server if you save them there. If you use the co-pilot, only the AI provider receives them, through your server. Your MCP agent receives them through your installation's MCP server. This version measures no traffic.
 
-![The sketch: Contract signed, five tasks in a row, Service live.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-exemple-sketch.webp)
+![The sketch: Contract signed, five tasks in a row, Service live.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-exemple-sketch.webp)
 
 *The sketch of the SD-WAN project.*
 
 ---
 
-<sub>Page generated from the editor's help (v1.4.7). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

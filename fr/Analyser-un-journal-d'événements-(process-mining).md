@@ -11,17 +11,17 @@ Le panneau qui s'ouvre a trois onglets :
 - **Durées** : l'attente médiane avant chaque étape. Les trois plus longues sont marquées comme goulets.
 - **Écarts** : la part des dossiers conformes, la fitness (de 0 à 1), et les écarts du plus fréquent au plus rare. Un clic sélectionne l'élément.
 
-![Le diagramme de commande avec le panneau Process mining sur l'onglet Écarts : 84 % des dossiers suivent le schéma, quatre écarts listés, et des pastilles rouges sur Vérifier le paiement, Vérifier le stock et Facturer.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/fr-journal-ecarts.webp)
+![Le diagramme de commande avec le panneau Process mining sur l'onglet Écarts : 84 % des dossiers suivent le schéma, quatre écarts listés, et des pastilles rouges sur Vérifier le paiement, Vérifier le stock et Facturer.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/fr-journal-ecarts.webp)
 
 *L'exemple fourni : 345 commandes sur 412 suivent le schéma, et la facture part 26 fois avant l'expédition.*
 
 Sans diagramme, **Dessiner le processus à partir du journal…** en tire une première version, sans IA et avec des passerelles exclusives seulement. **Demander au Co-pilote IA** lui envoie les totaux pour un modèle plus fin.
 
-![La fenêtre d'analyse : 412 dossiers, 2 468 événements, et pour chaque étape du journal son nombre de lignes et l'élément du diagramme associé.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/fr-journal-etapes.webp)
+![La fenêtre d'analyse : 412 dossiers, 2 468 événements, et pour chaque étape du journal son nombre de lignes et l'élément du diagramme associé.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/fr-journal-etapes.webp)
 
 *Chaque étape du journal trouve son élément du diagramme.*
 
-![Le schéma tiré du journal, avec les glissières Étapes affichées et Chemins affichés, et les boutons Demander au Co-pilote IA et Remplacer le diagramme.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/fr-journal-decouverte.webp)
+![Le schéma tiré du journal, avec les glissières Étapes affichées et Chemins affichés, et les boutons Demander au Co-pilote IA et Remplacer le diagramme.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/fr-journal-decouverte.webp)
 
 *Le processus tiré du journal, chemins rares masqués.*
 
@@ -29,4 +29,4 @@ Le journal reste dans le navigateur. Seuls des totaux en sortent, et seulement s
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.4.7). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.4.8). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

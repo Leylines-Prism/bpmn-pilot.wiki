@@ -15,7 +15,7 @@
 - [Check and tidy up](Check-and-tidy-up)
 - [Saving and My diagrams](Saving-and-My-diagrams)
 - [Multi-level map (call activity)](Multi-level-map-(call-activity))
-- [Open, import, export (XML, SVG, PNG, PDF)](Open,-import,-export-(XML,-SVG,-PNG,-PDF))
+- [Open, import, export (XML, SVG, PNG, PDF, draw.io)](Open,-import,-export-(XML,-SVG,-PNG,-PDF,-draw.io))
 - [Presenting](Presenting)
 - [Documenting elements (bpmn:documentation)](Documenting-elements-(bpmn-documentation))
 - [Process panel](Process-panel)
@@ -51,4 +51,4 @@
 
 ---
 
-<sub>Page generated from the editor's help (v1.4.7). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

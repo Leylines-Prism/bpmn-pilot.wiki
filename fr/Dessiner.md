@@ -8,14 +8,41 @@ En haut, les outils main , lasso , espace et connexion . Dessous, les formes : �
 **Palette**, tout en bas de la palette, choisit ce que proposent la palette, le menu contextuel et les listes **Ajouter un élément** et **Changer l'élément** :
 
 - **Essentiel** : événement de début, tâche, passerelle exclusive, événement de fin. De quoi faire un premier diagramme sans le reste du vocabulaire BPMN. C'est le réglage de départ.
+- **Logigramme** : les formes d'un logigramme classique, posées sur des éléments BPMN. Voir [Dessiner un logigramme](Dessiner#logigramme).
 - **Complète** : tous les éléments BPMN.
 - **Camunda 8** : masque ce que le moteur Camunda 8 n'exécute pas (passerelle complexe, transaction, événements d'annulation), d'après les règles de compatibilité de Camunda Modeler. Utile avant l'[export pour Camunda](Export-pour-Camunda-(8-et-7)).
 
 Un point orange sur le bouton signale une palette réduite. Le profil ne change pas le diagramme : un élément déjà dessiné reste tel quel, et le co-pilote IA garde tous ses outils. Le choix est retenu dans ce navigateur.
 
-![Le menu Éléments proposés ouvert depuis le bas de la palette, avec les profils Complète, Essentiel et Camunda 8, et à côté la palette réduite au profil Essentiel.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/fr-profils-palette.webp)
+![Le menu Éléments proposés ouvert depuis le bas de la palette, avec les profils Essentiel, Logigramme (coché), Complète et Camunda 8, au-dessus de la palette du profil Logigramme.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/fr-profils-palette.webp)
 
-*Le choix du profil, et la palette Essentiel avec son point orange.*
+*Le choix du profil, et la palette Logigramme avec son point orange.*
+
+<a id="logigramme"></a>
+## Dessiner un logigramme (flowchart)
+
+Le profil **Logigramme** propose les symboles d'un organigramme de programme, d'après la norme ISO 5807, redessinés pour BPMN Pilot. Chaque forme reste un élément BPMN marqué de sa forme : le fichier reste du BPMN valide, et un autre outil BPMN affiche l'élément d'origine. Flux, rangement, contrôle, co-pilote IA et exports fonctionnent comme pour un processus.
+
+| Forme | Usage | Élément BPMN |
+| --- | --- | --- |
+| Début, Fin (terminateur) | Entrée et sortie du logigramme | Événement de début ou de fin |
+| Étape | Une action | Tâche |
+| Décision | Une question, le texte dans le losange ; les flèches qui en partent portent les réponses | Passerelle exclusive |
+| Entrée / sortie | Une donnée reçue ou produite | Tâche |
+| Document | Un document produit ou lu | Tâche |
+| Base de données | Une lecture ou une écriture en base | Tâche |
+| Saisie manuelle | Une saisie au clavier | Tâche |
+| Préparation | Un réglage ou une initialisation | Tâche |
+| Sous-programme | Une procédure détaillée ailleurs, à lier à un [sous-niveau](Carte-à-plusieurs-niveaux-(activité-d'appel)) | Activité d'appel |
+| Texte libre | Un commentaire sans cadre | Annotation |
+
+Le menu contextuel d'une forme ajoute à la suite une étape, une décision ou une fin, déjà reliées. **… Ajouter une autre forme** ouvre la liste des autres formes. **Changer l'élément** passe d'une forme à l'autre au même endroit, ou rend l'aspect BPMN. Le texte d'un début, d'une fin ou d'une décision se tape dans la forme. Plusieurs flèches peuvent arriver sur une même étape : le contrôle ne le signale pas dans ce profil. Un fichier qui contient des formes de logigramme s'ouvre dans ce profil.
+
+Au [Co-pilote IA](Co-pilote-IA) ou à un agent MCP, demandez « un logigramme » : il donne leur forme aux éléments qu'il pose.
+
+![Un logigramme de traitement de commande : Début, Commande reçue (entrée / sortie), Saisir la commande (saisie manuelle), la décision En stock ? avec ses branches Oui et Non, Bon de livraison (document), Expédier le colis, Base des stocks, Fin, et sur la branche Non le sous-programme Commander au fournisseur et la préparation Réserver un quai, qui reboucle sur la décision. À gauche, la palette du profil Logigramme ; à droite de la forme sélectionnée, son menu contextuel.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/fr-logigramme.webp)
+
+*Un logigramme, la palette du profil et le menu contextuel d'une forme.*
 
 ## Le menu contextuel
 
@@ -30,7 +57,7 @@ Il apparaît à côté de l'élément sélectionné. Pour une tâche :
 - **Choisir la couleur** et **Mise en forme du texte** : voir [Couleurs et texte](Couleurs-et-texte).
 - **Copier le style** retient fond, contour, police et couleur du texte. **Coller le style** les applique à la sélection.
 
-![Menu contextuel d'une tâche sélectionnée : éléments à ajouter, connexion, changement de type, couleur, texte, copie du style et suppression.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/fr-menu-contextuel.webp)
+![Menu contextuel d'une tâche sélectionnée : éléments à ajouter, connexion, changement de type, couleur, texte, copie du style et suppression.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/fr-menu-contextuel.webp)
 
 *Le menu contextuel d'une tâche sélectionnée.*
 
@@ -77,12 +104,12 @@ Sur Mac, <kbd>Cmd</kbd> remplace <kbd>Ctrl</kbd>.
 
 ## La minicarte
 
-**Ouvrir la minicarte**, en haut à droite du canevas, montre le schéma entier. Faites glisser le cadre orange pour vous déplacer, ou cliquez à l'endroit voulu.
+**Ouvrir la minicarte**, en haut à droite du canevas, montre le schéma entier. Faites glisser le cadre orange pour vous déplacer, ou cliquez à l'endroit voulu. Sur un canevas étroit, ce bouton et **Présentation** n'affichent que leur pictogramme ; leur nom reste dans l'infobulle.
 
-![Le processus en quatre couloirs, avec les passerelles Sites prêts ? et Post-checks OK ? et leurs boucles.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/fr-exemple-lanes.webp)
+![Le processus en quatre couloirs, avec les passerelles Sites prêts ? et Post-checks OK ? et leurs boucles.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/fr-exemple-lanes.webp)
 
 *Quatre couloirs, deux décisions, deux boucles.*
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.4.7). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.4.8). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

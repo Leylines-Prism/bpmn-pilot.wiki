@@ -5,4 +5,4 @@ The editor is made for a computer, a mouse and a keyboard. On a phone or tablet 
 
 ---
 
-<sub>Page generated from the editor's help (v1.4.7). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

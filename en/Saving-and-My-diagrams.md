@@ -1,6 +1,6 @@
 Autosave has a single slot: **New** or opening a file replaces it. To keep several processes, open **My diagrams**, name your work and click **Save**. <kbd>Ctrl</kbd>+<kbd>S</kbd> updates the open record.
 
-![My diagrams window with two diagrams saved in the browser.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-mes-diagrammes.webp)
+![My diagrams window with two diagrams saved in the browser.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-mes-diagrammes.webp)
 
 *The window, with two diagrams saved in the browser.*
 
@@ -18,4 +18,4 @@ Autosave has a single slot: **New** or opening a file replaces it. To keep sever
 
 ---
 
-<sub>Page generated from the editor's help (v1.4.7). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

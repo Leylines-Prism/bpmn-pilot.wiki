@@ -14,7 +14,9 @@ Par rapport à la version en ligne, cette version ajoute :
 
 Le serveur MCP s'adresse aux agents installés sur un poste ou un serveur de votre réseau. Les assistants utilisés dans un onglet du navigateur (claude.ai, ChatGPT, Le Chat…) ne peuvent pas le joindre : voir les [questions fréquentes](Questions-fréquentes).
 
-Le serveur MCP donne aussi à l'agent des règles de modélisation et des prompts prêts à l'emploi, dans son menu de prompts ou en commandes (`/mcp__bpmn-pilot__review_diagram` dans Claude Code) : `model_process`, `model_collaboration`, `review_diagram`, `tidy_diagram`, `critique_description`, `add_agent_step`, `write_user_stories`, et pour le [mode Expert](Activer-le-mode-Expert) `propose_probabilities`, `rate_ai_potential`, `analyze_process`, `assess_compliance`, `model_from_event_log`, `fill_decision_table`. Les [exemples de prompts](Exemples-de-prompts) conviennent aussi.
+Le serveur MCP donne aussi à l'agent des règles de modélisation et des prompts prêts à l'emploi, dans son menu de prompts ou en commandes (`/mcp__bpmn-pilot__review_diagram` dans Claude Code) : `model_process`, `model_collaboration`, `review_diagram`, `tidy_diagram`, `critique_description`, `review_against_request`, `add_agent_step`, `write_user_stories`, et pour le [mode Expert](Activer-le-mode-Expert) `propose_probabilities`, `rate_ai_potential`, `analyze_process`, `assess_compliance`, `model_from_event_log`, `fill_decision_table`. Les [exemples de prompts](Exemples-de-prompts) conviennent aussi.
+
+Avec Claude Code, le plugin `bpmn-pilot-docker` règle la connexion et ajoute une compétence (skill) qui enchaîne ces étapes : relecture de la demande, dessin, contrôle, comparaison du dessin à la demande. La fenêtre **Connecter un agent** donne la commande, avec l'adresse du serveur et le jeton.
 
 <a id="sans-navigateur"></a>
 ## Sans navigateur ouvert (mode sans écran)
@@ -23,7 +25,7 @@ Par défaut, l'agent dessine dans un onglet ouvert de l'éditeur. Avec `docker-c
 
 Si vous ouvrez l'éditeur pendant ce temps, un bandeau le signale. **Ouvrir** charge le diagramme dans votre onglet, et l'agent y poursuit son travail ; sans ce clic, il ne touche jamais à votre diagramme. Si votre onglet utilise le co-pilote par clé API, l'agent reste dans l'onglet invisible : chaque IA a son diagramme. Avec l'option `returnFile`, `export_diagram` renvoie le fichier à l'agent.
 
-![Bandeau en haut du canevas : L'agent dessine « Agent 2026-11-29 10h10 » sans éditeur ouvert, avec un bouton Ouvrir et une croix.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/fr-bandeau-agent.webp)
+![Bandeau en haut du canevas : L'agent dessine « Agent 2026-11-29 10h10 » sans éditeur ouvert, avec un bouton Ouvrir et une croix.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/fr-bandeau-agent.webp)
 
 *Le bandeau qui annonce un diagramme dessiné sans éditeur ouvert.*
 
@@ -38,4 +40,4 @@ L'installation est décrite dans le [README du projet](https://github.com/Leylin
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.4.7). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.4.8). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

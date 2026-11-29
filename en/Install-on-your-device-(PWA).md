@@ -5,7 +5,7 @@ Once installed, BPMN-Pilot opens in its own window, from the Start menu, the Doc
 - **iPhone and iPad:** **Share**, **Add to Home Screen**.
 - **Firefox** on desktop does not install PWAs.
 
-![Right end of the toolbar: Help, theme, language, then the Install button, last.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-installer.webp)
+![Right end of the toolbar: Help, theme, language, then the Install button, last.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-installer.webp)
 
 *The Install button, in Chrome and Edge. It disappears once the PWA is installed.*
 
@@ -16,7 +16,7 @@ Once installed, BPMN-Pilot opens in its own window, from the Start menu, the Doc
 
 After a first visit, the editor and the help open without a network. The co-pilot needs one. When a new version comes out, a banner offers to **Reload**, keeping the current diagram.
 
-![Banner under the toolbar: a new version of BPMN-Pilot is available, with a Reload button and a cross.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-mise-a-jour.webp)
+![Banner under the toolbar: a new version of BPMN-Pilot is available, with a Reload button and a cross.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-mise-a-jour.webp)
 
 *The banner of a new version. The cross closes it: the new version applies the next time you open the editor.*
 
@@ -29,4 +29,4 @@ The Docker version installs on localhost or over HTTPS. It does not work offline
 
 ---
 
-<sub>Page generated from the editor's help (v1.4.7). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

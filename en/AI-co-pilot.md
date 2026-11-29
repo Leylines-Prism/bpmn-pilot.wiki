@@ -1,6 +1,6 @@
 **AI co-pilot** opens a chat. Describe the process, and the co-pilot draws it in the editor. It also edits the open diagram, colors it, tidies it up and checks it. Everything can be retouched by hand afterwards.
 
-![The AI co-pilot draws an online order process with two pools and four lanes](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/docs/demo.gif)
+![The AI co-pilot draws an online order process with two pools and four lanes](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/docs/demo.gif)
 
 *A request in plain language, and the diagram builds itself in the editor.*
 
@@ -26,7 +26,7 @@ Default: **API key**. Turning on **Local agent** in the connection window switch
 
 Default: **MCP agent**. With the [headless mode](Docker-version-and-its-MCP-server#without-browser), picking **API key** in your tab sends the agent to the invisible tab: the co-pilot works on your diagram, the agent on its own, saved in **My diagrams**.
 
-![AI co-pilot panel, Works with line: API key or MCP agent. MCP agent is picked: the panel explains that the agent works from its own window and shows the MCP state: Claude Code.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-ia-active.webp)
+![AI co-pilot panel, Works with line: API key or MCP agent. MCP agent is picked: the panel explains that the agent works from its own window and shows the MCP state: Claude Code.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-ia-active.webp)
 
 *MCP agent picked: the panel shows the connected agent.*
 
@@ -40,7 +40,7 @@ Open **Options** and choose a provider, with your own API key:
 
 Open **Options**. If the administrator set keys on the server (compose variables), **Server models** is the only choice: entering keys in the browser is turned off, and the server refuses any key sent by a page. There is nothing to enter: select the model. The administrator can turn key entry back on with `BROWSER_KEYS=on`.
 
-![Co-pilot options window: Provider Server models, greyed out, with the note that API keys are provided by the server and entering keys in the browser is turned off, then the choice of the Claude Opus 5.5 model.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-options-cles-serveur.webp)
+![Co-pilot options window: Provider Server models, greyed out, with the note that API keys are provided by the server and entering keys in the browser is turned off, then the choice of the Claude Opus 5.5 model.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-options-cles-serveur.webp)
 
 *Options when the server provides the keys.*
 
@@ -63,7 +63,7 @@ Without a key on the server, choose a provider and paste your API key:
 
 Paste the key, click **Test**, then pick the model in the list that fills in. Switching providers keeps the other keys.
 
-![Co-pilot options window with the Mistral provider chosen: address, empty API key, models, Test and List models buttons.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-options.webp)
+![Co-pilot options window with the Mistral provider chosen: address, empty API key, models, Test and List models buttons.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-options.webp)
 
 *Co-pilot options: Mistral chosen, waiting for the key.*
 
@@ -75,6 +75,8 @@ Write as you would to a colleague: who does what, in what order, with which deci
 > "Draw the handling of an expense claim. The employee enters it, their manager approves or rejects it. Above €500, accounting approves it too. Once approved, it is refunded within 5 days. One lane per actor."
 
 Then ask for changes ("add a reminder if the manager does not answer within 3 days"), or make them yourself. <kbd>Ctrl</kbd>+<kbd>Enter</kbd> sends, **Stop** interrupts, **New chat** starts over without touching the diagram.
+
+To read more comfortably, **Widen**, at the top of the panel, stretches it to two thirds of the screen; another click brings back its width. **Detach** opens it in a window of its own, to put on a second screen: it stays linked to the diagram, and closing it brings the panel back. Detach exists only in Chrome and Edge (Document Picture-in-Picture); elsewhere, the button does not appear.
 
 **Dictate** transcribes your voice into the input box, on your device: nothing leaves before **Send**. Chrome or Edge 139, or Firefox 160, on a computer; elsewhere, the button does not appear. While it listens, the button turns red, and a level meter shows the level and the name of the microphone, computed in the page.
 
@@ -92,7 +94,7 @@ A message holds up to 100,000 characters, files included.
 > [!NOTE]
 > "One color per actor, in pale tones. The rejection path in red, and accounting's tasks in bold."
 
-![Expense claim process in three lanes colored by the co-pilot: pale blue for the employee, orange for the manager, green for accounting. The refusal flow and the Claim refused event are red, and the Reimburse task is dark green with bold white text.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-ia-couleurs.webp)
+![Expense claim process in three lanes colored by the co-pilot: pale blue for the employee, orange for the manager, green for accounting. The refusal flow and the Claim refused event are red, and the Reimburse task is dark green with bold white text.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-ia-couleurs.webp)
 
 *An expense report colored by the co-pilot: one shade per actor, the rejection in red, and white text picked automatically on the dark green.*
 
@@ -100,9 +102,9 @@ The co-pilot uses the same settings as the Style group, and each request undoes 
 
 ## See what the co-pilot changed
 
-Shapes the co-pilot added get a magenta outline, shapes it changed a dashed one. A pill at the top of the canvas keeps count ("AI: 2 added, 1 changed"). On that pill:
+Shapes the co-pilot added get a magenta outline, shapes it changed a dashed one. A pill at the top of the canvas keeps count ("AI: 2 added, 1 changed", or "diagram redrawn entirely" when the AI replaced the whole diagram). An answer undone with <kbd>Ctrl</kbd>+<kbd>Z</kbd> is greyed out in the chat, marked "Undone". On that pill:
 
-- **Before / after** compares with the state before the answer (see [Compare two versions](Open,-import,-export-(XML,-SVG,-PNG,-PDF)#compare));
+- **Before / after** compares with the state before the answer (see [Compare two versions](Open,-import,-export-(XML,-SVG,-PNG,-PDF,-draw.io)#compare));
 - **Undo** reverts the whole answer at once, after confirmation if you edited in between;
 - the cross clears the marking, which never appears in exports.
 
@@ -112,4 +114,4 @@ The editor is free. The provider bills the calls to your account, and each messa
 
 ---
 
-<sub>Page generated from the editor's help (v1.4.7). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

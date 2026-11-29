@@ -8,12 +8,14 @@ Your own AI agent, installed on your computer (Claude Desktop, Claude Code, Curs
 2. Turn on **Local agent** (if not already picked, the co-pilot switches to [MCP agent](AI-co-pilot#active-ai)). Until then, the page opens no connection to your computer. Chrome and Edge ask once to allow access to the local network: accept.
 3. Ask your agent: "Describe the diagram open in BPMN Pilot." The button then reads "MCP:" followed by the agent's name.
 
-![Connect an agent window: agent choice (Claude Desktop, Claude Code, VS Code, Cursor), Download bpmn-pilot.mcpb button and Local agent switch, which connects this tab to the computer's relay.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-agent-local.webp)
+![Connect an agent window: agent choice (Claude Desktop, Claude Code, VS Code, Cursor), Download bpmn-pilot.mcpb button and Local agent switch, which connects this tab to the computer's relay.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-agent-local.webp)
 
 *The Connect an agent window of the online version.*
 
 The agent works in the tab used last: keep it open. An export (BPMN, PNG, SVG, PDF, Word, Excel, report…) comes back to the agent directly, or waits behind **Download**. Safari blocks the connection from an HTTPS page to the computer: use Chrome, Edge or Firefox. What goes where: [Privacy](Privacy). Assistants used in a browser tab (claude.ai, ChatGPT, Le Chat…) run on their vendor's servers and cannot reach your computer: use their desktop app, or an agent such as Claude Code.
 
+With Claude Code, the BPMN Pilot plugin sets up the same connection and adds a modeling skill: it reviews the request, draws, checks and compares the drawing with the request. In a terminal: `claude plugin marketplace add Leylines-Prism/bpmn-pilot && claude plugin install bpmn-pilot@bpmn-pilot`. The **Connect an agent** window gives the command.
+
 ---
 
-<sub>Page generated from the editor's help (v1.4.7). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

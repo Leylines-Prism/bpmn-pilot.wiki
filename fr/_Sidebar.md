@@ -9,7 +9,7 @@
 - [Vérifier et ranger](Vérifier-et-ranger)
 - [Enregistrer et Mes diagrammes](Enregistrer-et-Mes-diagrammes)
 - [Carte à plusieurs niveaux (activité d'appel)](Carte-à-plusieurs-niveaux-(activité-d'appel))
-- [Ouvrir, importer, exporter (XML, SVG, PNG, PDF)](Ouvrir,-importer,-exporter-(XML,-SVG,-PNG,-PDF))
+- [Ouvrir, importer, exporter (XML, SVG, PNG, PDF, draw.io)](Ouvrir,-importer,-exporter-(XML,-SVG,-PNG,-PDF,-draw.io))
 - [Présenter](Présenter)
 - [Documenter les éléments (bpmn:documentation)](Documenter-les-éléments-(bpmn-documentation))
 - [Panneau Processus](Panneau-Processus)

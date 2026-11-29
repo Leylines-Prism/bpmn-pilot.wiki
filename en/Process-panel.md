@@ -4,6 +4,15 @@ The right-hand panel shows the properties of the selected element, or of the pro
 
 The **General** group gives the displayed **Name**, the technical **ID** (unique, no spaces, to change only when an external tool requires it) and, for the process, the **Executable** box (`isExecutable`), useful only for a workflow engine. With pools, the process settings are in the pool's General group.
 
+<a id="process-name"></a>
+## Naming the main process
+
+The main process has a **Name** too: click the canvas background and the panel shows the process with the **General** group open. While this name is empty, the breadcrumb of collapsed subprocesses, the **Map** and the panel header show the diagram name, in italics. The pencil, on hovering the first link of the breadcrumb or the process row of the Map, opens this field directly. The name is saved in the .bpmn file (`name` attribute of `bpmn:process`) and read by other BPMN tools. With pools, each pool's name is shown.
+
+![The Diagram map open, the process row in italics “Purchase” with the pencil on its right, and the Process panel showing the same name in italics above the empty Name field.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-nom-processus.webp)
+
+*Unnamed process: the diagram name in italics, and the pencil to name it.*
+
 ## Other groups
 
 A click on its title folds a group; a dot marks a filled group. Fixed order: **General**, **Style**, the groups specific to the type (**Sub-level**, **AI agent**, **Timer**, **Message**…), **Documentation**, **Responsibilities (RACI)**. In [Expert mode](Turn-on-Expert-mode), an **Expert mode** divider comes before the groups of the [modules](Turn-on-Expert-mode#modules) turned on, in the order of their window.
@@ -25,18 +34,18 @@ The lane says which department acts. For each activity, set **Assigned to** (the
 
 On a flow leaving an exclusive or inclusive gateway, **Condition** takes the rule in plain words ("Amount < 3000"). It is written to the standard `conditionExpression` element, and the [Camunda export](Export-for-Camunda-(8-and-7)) translates it for the engine.
 
-![Process panel of the Write the HLD and LLD task: Assigned to Karim Benali, Systems used SD-WAN orchestrator, IPAM, wiki, Responsibilities (RACI) group with Accountable Engineering lead, Consulted Security and Informed Customer, then, under the Expert mode rule, Token simulation collapsed, the AI potential group with the AI-assisted rating and its reason, and Risks and compliance collapsed.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-panneau-raci.webp)
+![Process panel of the Write the HLD and LLD task: Assigned to Karim Benali, Systems used SD-WAN orchestrator, IPAM, wiki, Responsibilities (RACI) group with Accountable Engineering lead, Consulted Security and Informed Customer, then, under the Expert mode rule, Token simulation collapsed, the AI potential group with the AI-assisted rating and its reason, and Risks and compliance collapsed.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-panneau-raci.webp)
 
 *Assigned to, Systems used, RACI and, in Expert mode, AI potential.*
 
-![Process panel of the Yes flow leaving the decision: the Condition field holds Amount &lt; 3000.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-condition-flux.webp)
+![Process panel of the Yes flow leaving the decision: the Condition field holds Amount &lt; 3000.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-condition-flux.webp)
 
 *The plain-words condition of a branch.*
 
-![The documented process: the documentation badge on the tasks.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-exemple-documented.webp)
+![The documented process: the documentation badge on the tasks.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-exemple-documented.webp)
 
 *The documented process.*
 
 ---
 
-<sub>Page generated from the editor's help (v1.4.7). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

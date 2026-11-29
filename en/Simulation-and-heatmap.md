@@ -1,10 +1,10 @@
 **Simulation** puts a play button on each start event. A click sends a token along the flows; at exclusive gateways, you pick the path, or the [autopilot](Simulation-and-heatmap#autopilot) does. The slider at the bottom of the canvas sets the speed, the log lists the steps. The canvas is locked, and the co-pilot commands of the Expert menu greyed out, until **Stop simulation**.
 
-![A token runs through the purchase process, at 0.5× then 3×](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/docs/token-simulation.gif)
+![A token runs through the purchase process, at 0.5× then 3×](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/docs/token-simulation.gif)
 
 *A token slowed down, then sped up with the speed slider.*
 
-![Simulation running: a token is on the first task, and the gateway button picks the path.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-simulation.webp)
+![Simulation running: a token is on the first task, and the gateway button picks the path.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-simulation.webp)
 
 *A simulation running: the token moves from task to task.*
 
@@ -20,7 +20,7 @@ On a flow leaving a gateway, the **Probability (%)** field of the **Token simula
 
 **Autopilot**, in the speed frame, lets each gateway pick its branch when a token arrives, like [Run N tokens](Simulation-and-heatmap#heatmap): from the flow probabilities, or the [decision table](Decision-tables-(DMN)) just before. An inclusive gateway takes each branch by its probability, at least one. Several tokens in a row show the actual distribution, visible on the heatmap. A click on a gateway's button forces the branch until the next token. Off by default; the choice is kept in this browser.
 
-![Simulation with the Autopilot button on in the speed frame: the gateway picked its branch, colored, the other one greyed out.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-pilote-auto.webp)
+![Simulation with the Autopilot button on in the speed frame: the gateway picked its branch, colored, the other one greyed out.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-pilote-auto.webp)
 
 *The autopilot picks the branch for each token.*
 
@@ -29,7 +29,7 @@ On a flow leaving a gateway, the **Probability (%)** field of the **Token simula
 
 In the same group, a goal sits on what it measures: the share of instances ending at an **end event** (at least 80% approved), or the number of passes per 100 instances on an **activity** (at most 15 document requests). After a token run, the [report](Process-report) says whether it is met.
 
-![Token simulation group of the Process panel for the end event Service live: Goal, share of instances (%) set to 80, and Goal is a minimum (at least).](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-objectif.webp)
+![Token simulation group of the Process panel for the end event Service live: Goal, share of instances (%) set to 80, and Goal is a minimum (at least).](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-objectif.webp)
 
 *A goal on an end event.*
 
@@ -46,22 +46,22 @@ The heatmap colors each element and flow by the number of tokens that went throu
 
 After a business rule task linked to a [decision table](Decision-tables-(DMN)), a gateway without probabilities splits tokens by the table's rules. The heatmap counts passes, not durations or costs. The PDF report includes it as long as the diagram does not change.
 
-![The branch probability in the Process panel, then the heatmap after 200 tokens](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/docs/heatmap.gif)
+![The branch probability in the Process panel, then the heatmap after 200 tokens](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/docs/heatmap.gif)
 
 *A probability set on a branch, then 200 tokens computed at once.*
 
-![Heatmap after 100 tokens on the internal purchase: budget check in red, run more than once per instance, less used branches in yellow, with each activity's badge and the legend.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-heatmap.webp)
+![Heatmap after 100 tokens on the internal purchase: budget check in red, run more than once per instance, less used branches in yellow, with each activity's badge and the legend.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-heatmap.webp)
 
 *The map after 100 tokens: the budget check, in red, is the busiest activity.*
 
-![Heatmap after 100 tokens on a process where an exclusive split leads to a parallel merge: red badge 100 blocked on the merge, and Ship in dashed grey, never reached.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-instances-bloquees.webp)
+![Heatmap after 100 tokens on a process where an exclusive split leads to a parallel merge: red badge 100 blocked on the merge, and Ship in dashed grey, never reached.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-instances-bloquees.webp)
 
 *A parallel merge after an exclusive split: no instance completes.*
 
-![The heatmap after 1000 tokens: Run the site survey in red, reached again through the findings loop.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.7/src/help/img/en-exemple-simulation.webp)
+![The heatmap after 1000 tokens: Run the site survey in red, reached again through the findings loop.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-exemple-simulation.webp)
 
 *The heatmap after 1000 tokens.*
 
 ---
 
-<sub>Page generated from the editor's help (v1.4.7). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

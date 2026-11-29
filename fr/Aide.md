@@ -15,7 +15,7 @@
 - [Vérifier et ranger](Vérifier-et-ranger)
 - [Enregistrer et Mes diagrammes](Enregistrer-et-Mes-diagrammes)
 - [Carte à plusieurs niveaux (activité d'appel)](Carte-à-plusieurs-niveaux-(activité-d'appel))
-- [Ouvrir, importer, exporter (XML, SVG, PNG, PDF)](Ouvrir,-importer,-exporter-(XML,-SVG,-PNG,-PDF))
+- [Ouvrir, importer, exporter (XML, SVG, PNG, PDF, draw.io)](Ouvrir,-importer,-exporter-(XML,-SVG,-PNG,-PDF,-draw.io))
 - [Présenter](Présenter)
 - [Documenter les éléments (bpmn:documentation)](Documenter-les-éléments-(bpmn-documentation))
 - [Panneau Processus](Panneau-Processus)
@@ -51,4 +51,4 @@
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.4.7). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.4.8). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
