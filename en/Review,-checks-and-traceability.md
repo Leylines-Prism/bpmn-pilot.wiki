@@ -1,6 +1,6 @@
 Around each answer, the co-pilot shows what it understood, what the editor checked and where the result comes from.
 
-![AI co-pilot panel after a purchase request: three points to clarify marked To decide, Important and Minor, each with the assumption used, the answer, the steps line, the report 7/7 checks passed, the comparison with the request with no difference found, the provider, model, duration and date line, the Retry with button and its model choice, and the destination line above the input.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/en-ia-controles.webp)
+![AI co-pilot panel after a purchase request: three points to clarify marked To decide, Important and Minor, each with the assumption used, the answer, the steps line, the report 7/7 checks passed, the comparison with the request with no difference found, the provider, model, duration and date line, the Retry with button and its model choice, and the destination line above the input.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/en-ia-controles.webp)
 
 *Points to clarify, check report, traceability and destination, around an answer.*
 
@@ -23,7 +23,7 @@ Review, self-correction and comparison cost extra requests. **Review the request
 | Every element drawn (DI) | model element never drawn, shape without bounds, flow with fewer than two points, element drawn twice, drawing pointing to a missing element |
 | Opens again in the editor (bpmn-js reimport) | bpmn-js warning when reading the document again, beyond those already raised by the metamodel |
 | Modeling rules (bpmnlint) | error from the recommended rules: isolated element, missing start or end, element without a name, superfluous gateway… (warnings are counted without failing the check) |
-| Readable drawing (overlaps, labels and flow routes) | two shapes that overlap; as warnings, without failing the check: label lying on a shape or on another label, flow crossing a label, flow passing under a shape that is neither its source nor its target, two flows drawn on top of each other, slanted flow segment, sequence flow going leftward without looping back, two flows leaving or reaching a task or an event at the same point, more than 50 tasks, events and gateways on one level (above that, group steps into collapsed sub-processes) |
+| Readable drawing (overlaps, labels and flow routes) | two shapes that overlap; as warnings, without failing the check: label lying on a shape or on another label, label cut by the border of a pool, a lane or an expanded sub-process, flow crossing a label, its own included, flow passing under a shape that is neither its source nor its target, two flows drawn on top of each other, slanted flow segment, sequence flow going leftward without looping back, two flows leaving or reaching a task or an event at the same point, more than 50 tasks, events and gateways on one level (above that, group steps into collapsed sub-processes) |
 
 <a id="checks-mcp"></a>
 ## With an MCP agent
@@ -32,4 +32,4 @@ In the [Docker version](Docker-version-and-its-MCP-server), and online with a [l
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.0). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.1). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

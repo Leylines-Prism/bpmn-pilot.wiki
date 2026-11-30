@@ -2,11 +2,11 @@
 
 Un jeton marque l'endroit où en est une instance du processus, c'est-à-dire une exécution réelle, comme une commande. Une divergence parallèle donne plusieurs jetons à la même instance.
 
-![Un jeton parcourt le processus d'achat, à 0,5× puis à 3×](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/docs/token-simulation.fr.gif)
+![Un jeton parcourt le processus d'achat, à 0,5× puis à 3×](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/docs/token-simulation.fr.gif)
 
 *Un jeton ralenti puis accéléré avec la glissière de vitesse.*
 
-![Simulation en cours : un jeton est sur la première tâche, et le bouton de la passerelle choisit le chemin.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/fr-simulation.webp)
+![Simulation en cours : un jeton est sur la première tâche, et le bouton de la passerelle choisit le chemin.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-simulation.webp)
 
 *Une simulation en cours : le jeton avance de tâche en tâche.*
 
@@ -22,7 +22,7 @@ Sur un flux qui sort d'une passerelle, le champ **Probabilité (%)** du groupe *
 
 **Pilote auto**, dans le cadre de la vitesse, laisse chaque passerelle choisir sa branche à l'arrivée d'un jeton, comme [Lancer N instances](Simulation-et-carte-de-chaleur#carte-chaleur) : selon les probabilités des flux, ou la [table de décision](Tables-de-décision-(DMN)) qui précède. Une passerelle inclusive prend chaque branche selon sa probabilité, au moins une. Plusieurs instances à la suite montrent la répartition réelle, visible sur la carte de chaleur. Un clic sur le bouton d'une passerelle force la branche jusqu'au jeton suivant. Éteint par défaut ; le choix est retenu dans votre navigateur.
 
-![Simulation avec le bouton Pilote auto allumé dans le cadre de la vitesse : la passerelle a choisi sa branche, colorée, l'autre est grisée.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/fr-pilote-auto.webp)
+![Simulation avec le bouton Pilote auto allumé dans le cadre de la vitesse : la passerelle a choisi sa branche, colorée, l'autre est grisée.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-pilote-auto.webp)
 
 *Le pilote automatique choisit la branche à chaque jeton.*
 
@@ -31,7 +31,7 @@ Sur un flux qui sort d'une passerelle, le champ **Probabilité (%)** du groupe *
 
 Dans le même groupe, un objectif se pose sur ce qu'il mesure : la part des instances qui finissent sur un **événement de fin** (au moins 80 % acceptées), ou le nombre de passages pour 100 instances sur une **activité** (au plus 15 demandes de pièces). Après une simulation, le [rapport](Rapport-de-processus) dit s'il est atteint.
 
-![Groupe Simulation de jetons du panneau Processus pour l'événement de fin Service en production : Objectif, part des instances (%) à 80, et L'objectif est un minimum (au moins).](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/fr-objectif.webp)
+![Groupe Simulation de jetons du panneau Processus pour l'événement de fin Service en production : Objectif, part des instances (%) à 80, et L'objectif est un minimum (au moins).](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-objectif.webp)
 
 *Un objectif sur un événement de fin.*
 
@@ -48,22 +48,22 @@ La carte colore chaque élément et chaque flux selon le nombre de jetons passé
 
 Après une tâche de règle métier liée à une [table de décision](Tables-de-décision-(DMN)), une passerelle sans probabilité répartit les instances selon les règles de la table. La carte compte des passages, pas des durées ni des coûts. Le rapport en PDF la reprend tant que le diagramme ne change pas.
 
-![La probabilité d'une branche dans le panneau Processus, puis la carte de chaleur après 200 instances](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/docs/heatmap.fr.gif)
+![La probabilité d'une branche dans le panneau Processus, puis la carte de chaleur après 200 instances](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/docs/heatmap.fr.gif)
 
 *Une probabilité posée sur une branche, puis 200 instances calculées en une fois.*
 
-![Carte de chaleur après 100 instances sur l'achat interne : la vérification du budget en rouge, passée plus d'une fois par instance, les branches moins empruntées en jaune, avec la pastille de chaque activité et la légende.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/fr-carte-chaleur.webp)
+![Carte de chaleur après 100 instances sur l'achat interne : la vérification du budget en rouge, passée plus d'une fois par instance, les branches moins empruntées en jaune, avec la pastille de chaque activité et la légende.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-carte-chaleur.webp)
 
 *La carte après 100 instances : la vérification du budget, en rouge, est l'activité la plus sollicitée.*
 
-![Carte de chaleur après 100 instances sur un processus où une divergence exclusive mène à une convergence parallèle : pastille rouge 100 bloquées sur la convergence, et Expédier en gris pointillé, jamais atteint.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/fr-instances-bloquees.webp)
+![Carte de chaleur après 100 instances sur un processus où une divergence exclusive mène à une convergence parallèle : pastille rouge 100 bloquées sur la convergence, et Expédier en gris pointillé, jamais atteint.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-instances-bloquees.webp)
 
 *Une convergence parallèle derrière une divergence exclusive : aucune instance ne finit.*
 
-![La carte de chaleur après 1 000 instances : Réaliser le site survey en rouge, repassé à cause de la boucle des réserves.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/fr-exemple-simulation.webp)
+![La carte de chaleur après 1 000 instances : Réaliser le site survey en rouge, repassé à cause de la boucle des réserves.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-exemple-simulation.webp)
 
 *La carte de chaleur après 1000 jetons.*
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.5.0). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.1). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

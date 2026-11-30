@@ -34,4 +34,4 @@ With the first save, BPMN Pilot asks your browser for persistent storage: it the
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.0). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.1). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

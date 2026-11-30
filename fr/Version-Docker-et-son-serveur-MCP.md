@@ -25,7 +25,7 @@ Par défaut, l'agent dessine dans un onglet ouvert de l'éditeur. Avec `docker-c
 
 Si vous ouvrez l'éditeur pendant ce temps, un bandeau le signale. **Ouvrir** charge le diagramme dans votre onglet, et l'agent y poursuit son travail ; sans ce clic, il ne touche jamais à votre diagramme. Si votre onglet utilise le co-pilote par clé API, l'agent reste dans l'onglet invisible : chaque IA a son diagramme. Avec l'option `returnFile`, `export_diagram` renvoie le fichier à l'agent.
 
-![Bandeau en haut du canevas : L'agent dessine « Agent 2026-11-29 10h10 » sans éditeur ouvert, avec un bouton Ouvrir et une croix.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/fr-bandeau-agent.webp)
+![Bandeau en haut du canevas : L'agent dessine « Agent 2026-11-29 10h10 » sans éditeur ouvert, avec un bouton Ouvrir et une croix.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-bandeau-agent.webp)
 
 *Le bandeau qui annonce un diagramme dessiné sans éditeur ouvert.*
 
@@ -41,9 +41,9 @@ Pour sauvegarder ce dossier, chiffré, et le restaurer, voir le [guide de sauveg
 <a id="docker-reseau"></a>
 ## Accès depuis vos autres appareils (réseau)
 
-La version Docker n'a pas de comptes utilisateurs. Seul l'accès des agents (`/mcp`) demande un jeton, `MCP_TOKEN`. Les pages, le co-pilote IA (`/chat`) et les diagrammes enregistrés (`/diagrams`) vérifient seulement l'origine de la requête : cela arrête une page web étrangère, pas un programme qui écrit ses propres en-têtes. Quiconque atteint le serveur peut donc lire, modifier ou supprimer les diagrammes enregistrés, et utiliser les clés API du serveur. Si le serveur accepte les clés saisies dans le navigateur (`BROWSER_KEYS=on`, coupé par défaut), il appelle aussi l'adresse de fournisseur donnée par la page : un fournisseur public en HTTPS, ou une adresse de votre réseau déclarée dans `RELAY_ENDPOINTS` (pour Ollama).
+La version Docker n'a pas de comptes utilisateurs. Seul l'accès des agents (`/mcp`) demande un jeton, `MCP_TOKEN`. Les pages, le co-pilote IA (`/chat`) et les diagrammes enregistrés (`/diagrams`) vérifient seulement l'origine de la requête : cela arrête une page web étrangère, pas un programme qui écrit ses propres en-têtes. Quiconque atteint le serveur peut donc lire, modifier ou supprimer les diagrammes enregistrés, et utiliser les clés API du serveur. Si le serveur accepte les clés saisies dans le navigateur (`BROWSER_KEYS=on`, coupé par défaut), il appelle aussi l'adresse de fournisseur donnée par la page : un fournisseur public en HTTPS, ou une adresse de votre réseau déclarée dans `RELAY_ENDPOINTS` (pour Ollama). `RELAY_MODE=strict` limite ces adresses à celles déclarées. Il ne vaut que pour ce relais, ni pour les fournisseurs réglés dans le compose, choisis par l'administrateur, ni pour le reste du trafic du serveur : ce n'est pas un pare-feu.
 
-Le serveur fixe aussi des limites, réglables dans le compose (`0` les coupe) : 4 conversations du co-pilote à la fois (`CHAT_MAX_CONCURRENT`), 30 requêtes par minute et par adresse (`CHAT_RATE_LIMIT`), 500 diagrammes (`DIAGRAMS_MAX_COUNT`), 1 Go pour les diagrammes et leurs versions (`STORAGE_MAX_MB`) et 1 Go pour les exports (`EXPORTS_MAX_MB`). Au-delà, la demande est refusée avec un message, et rien n'est supprimé pour faire de la place.
+Le serveur fixe aussi des limites, réglables dans le compose (`0` les coupe) : 4 conversations du co-pilote à la fois (`CHAT_MAX_CONCURRENT`), 30 requêtes par minute et par adresse (`CHAT_RATE_LIMIT`), 500 diagrammes (`DIAGRAMS_MAX_COUNT`), 1 Go pour les diagrammes et leurs versions (`STORAGE_MAX_MB`) et 1 Go pour les exports (`EXPORTS_MAX_MB`). Au-delà, la demande est refusée avec un message, et rien n'est supprimé pour faire de la place. Ce sont des plafonds vérifiés par l'application avant chaque écriture, pas des quotas disque stricts : deux enregistrements au même instant peuvent passer tous les deux. Pour une limite ferme, donnez au dossier de données son propre volume ou un quota disque.
 
 Toute personne qui atteint le serveur est considérée comme autorisée : le réseau est la frontière de confiance, et il n'y a pas d'accès invité. `MCP_TOKEN` protège `/mcp` seulement. Choisissez le réseau selon l'usage :
 
@@ -58,4 +58,4 @@ L'installation est décrite dans le [README du projet](https://github.com/Leylin
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.5.0). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.1). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

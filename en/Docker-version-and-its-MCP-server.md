@@ -25,7 +25,7 @@ By default, the agent draws in an open editor tab. With `docker-compose.headless
 
 If you open the editor meanwhile, a banner says so. **Open** loads the diagram in your tab, and the agent carries on there; without that click, it never touches your diagram. If your tab uses the co-pilot with an API key, the agent stays in the invisible tab: each AI has its own diagram. With the `returnFile` option, `export_diagram` returns the file to the agent.
 
-![Banner at the top of the canvas: The agent is drawing “Agent 2026-11-29 10:10” without an open editor, with an Open button and a cross.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/en-bandeau-agent.webp)
+![Banner at the top of the canvas: The agent is drawing “Agent 2026-11-29 10:10” without an open editor, with an Open button and a cross.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/en-bandeau-agent.webp)
 
 *The banner that announces a diagram drawn without an open editor.*
 
@@ -41,9 +41,9 @@ To back up this folder, encrypted, and restore it, see the [backup guide](https:
 <a id="docker-network"></a>
 ## Access from your other devices (network)
 
-The Docker version has no user accounts. Only agent access (`/mcp`) asks for a token, `MCP_TOKEN`. The pages, the AI co-pilot (`/chat`) and saved diagrams (`/diagrams`) only check where the request comes from: that stops a foreign web page, not a program that writes its own headers. Anyone who reaches the server can therefore read, change or delete the saved diagrams, and use the server's API keys. If the server accepts keys typed in the browser (`BROWSER_KEYS=on`, off by default), it also calls the provider address given by the page: a public provider over HTTPS, or an address on your network declared in `RELAY_ENDPOINTS` (for Ollama).
+The Docker version has no user accounts. Only agent access (`/mcp`) asks for a token, `MCP_TOKEN`. The pages, the AI co-pilot (`/chat`) and saved diagrams (`/diagrams`) only check where the request comes from: that stops a foreign web page, not a program that writes its own headers. Anyone who reaches the server can therefore read, change or delete the saved diagrams, and use the server's API keys. If the server accepts keys typed in the browser (`BROWSER_KEYS=on`, off by default), it also calls the provider address given by the page: a public provider over HTTPS, or an address on your network declared in `RELAY_ENDPOINTS` (for Ollama). `RELAY_MODE=strict` limits these addresses to the ones declared. It applies to that relay only, not to the providers set in the compose file, which the administrator chooses, nor to the rest of the server's traffic: it is not a firewall.
 
-The server also sets limits, adjustable in the compose file (`0` turns one off): 4 co-pilot conversations at a time (`CHAT_MAX_CONCURRENT`), 30 requests per minute and per address (`CHAT_RATE_LIMIT`), 500 diagrams (`DIAGRAMS_MAX_COUNT`), 1 GB for diagrams and their versions (`STORAGE_MAX_MB`) and 1 GB for exports (`EXPORTS_MAX_MB`). Past them, the request is refused with a message, and nothing is deleted to make room.
+The server also sets limits, adjustable in the compose file (`0` turns one off): 4 co-pilot conversations at a time (`CHAT_MAX_CONCURRENT`), 30 requests per minute and per address (`CHAT_RATE_LIMIT`), 500 diagrams (`DIAGRAMS_MAX_COUNT`), 1 GB for diagrams and their versions (`STORAGE_MAX_MB`) and 1 GB for exports (`EXPORTS_MAX_MB`). Past them, the request is refused with a message, and nothing is deleted to make room. These are caps checked by the application before each write, not strict disk quotas: two saves at the same moment can both pass. For a hard limit, give the data folder its own volume or a disk quota.
 
 Anyone who reaches the server is treated as authorized: the network is the trust boundary, and there is no guest access. `MCP_TOKEN` protects `/mcp` only. Choose the network for the use:
 
@@ -58,4 +58,4 @@ Installation is described in the [project README](https://github.com/Leylines-Pr
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.0). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.1). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

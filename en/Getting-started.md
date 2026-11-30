@@ -1,6 +1,6 @@
 A new diagram already holds a start, a task and an end. Build on them, or delete them.
 
-![The editor with an expense claim process: the palette on the left, the canvas, and the AI co-pilot panel open on the right.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/en-editeur.webp)
+![The editor with an expense claim process: the palette on the left, the canvas, and the AI co-pilot panel open on the right.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/en-editeur.webp)
 
 *The editor, with the AI co-pilot panel open on the right. The Process panel is hidden here.*
 
@@ -32,4 +32,4 @@ In draw.io, Lucidchart or Visio, a shape means whatever its author meant. In BPM
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.0). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.1). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

@@ -1,6 +1,6 @@
 Une tâche utilisateur demande quelque chose à une personne : un montant, une catégorie, un accord. Le module **Formulaires des tâches** décrit ce qu'elle saisit, avec form-js, l'éditeur de formulaires de bpmn.io que Camunda utilise aussi. Le formulaire est rangé dans le fichier .bpmn, sur la tâche. Allumez le module dans [Choisir les modules](Activer-le-mode-Expert#modules) : il est éteint par défaut.
 
-![La tâche utilisateur Saisir la note de frais avec sa pastille Formulaire, et le groupe Formulaire du panneau Processus : deux champs, Montant et Catégorie, les variables remplies, et les boutons Modifier le formulaire, Exporter .form et Retirer.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/fr-formulaire-tache.webp)
+![La tâche utilisateur Saisir la note de frais avec sa pastille Formulaire, et le groupe Formulaire du panneau Processus : deux champs, Montant et Catégorie, les variables remplies, et les boutons Modifier le formulaire, Exporter .form et Retirer.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-formulaire-tache.webp)
 
 *Une tâche et son formulaire : la pastille sur le canevas, le groupe Formulaire dans le panneau.*
 
@@ -18,7 +18,7 @@ Le formulaire s'ouvre en plein écran. Glissez les composants (champ texte, nomb
 
 Une clé en double ou qui n'est pas un nom de variable (`1abc`, `mon-montant`) est signalée sous l'en-tête pendant l'édition. Dans l'**Aperçu**, la zone **Données d'essai** reçoit les variables du processus en JSON, par exemple `{ "lignes": [{ "id": 1, "name": "Repas" }] }`, puis **Appliquer** : tableaux, aperçus de document, options tirées d'une variable, conditions et textes s'en servent. Ces données restent dans la page, jamais dans le diagramme. L'aperçu ne charge aucun contenu externe (image d'un autre site, iframe, document) : un bandeau les nomme, ils s'afficheront dans l'application qui exécute le formulaire.
 
-![La fenêtre du formulaire : la palette des composants à gauche, le formulaire Note de frais au centre avec Montant et Catégorie, les réglages du champ choisi à droite, et les onglets Modifier et Aperçu.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/fr-formulaire-editeur.webp)
+![La fenêtre du formulaire : la palette des composants à gauche, le formulaire Note de frais au centre avec Montant et Catégorie, les réglages du champ choisi à droite, et les onglets Modifier et Aperçu.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-formulaire-editeur.webp)
 
 *La fenêtre du formulaire, éditée avec form-js.*
 
@@ -32,7 +32,7 @@ Une branche qui teste `Montant > 500` lit la variable `montant`. Dès que le dia
 
 En [simulation de jetons](Simulation-et-carte-de-chaleur), le jeton s'arrête sur une tâche à formulaire, qui s'ouvre à droite. **Envoyer et continuer** garde vos réponses et relance le jeton, **Passer** le relance sans saisie. Les réponses choisissent les branches des passerelles exclusives : première condition vraie, sinon flux par défaut. Une passerelle dont les branches portent des réponses (« Transport », « Repas ») lit la variable qui porte son nom (`categorie` pour « Catégorie »), comme à l'[export pour Camunda](Export-pour-Camunda-(8-et-7)). Les réponses repartent de zéro à chaque réinitialisation.
 
-![Simulation en cours : le jeton attend sur Saisir la note de frais, et le formulaire ouvert à droite propose Montant 742 et Catégorie Repas, avec les boutons Passer et Envoyer et continuer.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/fr-formulaire-simulation.webp)
+![Simulation en cours : le jeton attend sur Saisir la note de frais, et le formulaire ouvert à droite propose Montant 742 et Catégorie Repas, avec les boutons Passer et Envoyer et continuer.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-formulaire-simulation.webp)
 
 *Le formulaire pendant la simulation : la réponse Repas envoie le jeton vers la vérification de la facture.*
 
@@ -53,4 +53,4 @@ Le co-pilote écrit le formulaire avec les clés que le processus lit ensuite. *
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.5.0). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.1). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

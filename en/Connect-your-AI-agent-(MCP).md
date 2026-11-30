@@ -8,7 +8,7 @@ Your own AI agent, installed on your computer (Claude Desktop, Claude Code, Curs
 2. Turn on **Local agent** (if not already picked, the co-pilot switches to [MCP agent](AI-co-pilot#active-ai)). Until then, the page opens no connection to your computer. Chrome and Edge ask once to allow access to the local network: accept.
 3. Ask your agent: "Describe the diagram open in BPMN Pilot." The button then reads "MCP:" followed by the agent's name.
 
-![Connect an agent window: agent choice (Claude Desktop, Claude Code, VS Code, Cursor), Download bpmn-pilot.mcpb button and Local agent switch, which connects your tab to your computer's relay.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/en-agent-local.webp)
+![Connect an agent window: agent choice (Claude Desktop, Claude Code, VS Code, Cursor), Download bpmn-pilot.mcpb button and Local agent switch, which connects your tab to your computer's relay.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/en-agent-local.webp)
 
 *The Connect an agent window of the online version.*
 
@@ -18,4 +18,4 @@ With Claude Code, the BPMN Pilot plugin sets up the same connection and adds a m
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.0). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.1). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

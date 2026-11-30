@@ -1,6 +1,6 @@
 Autour de chaque réponse, le co-pilote montre ce qu'il a compris, ce que l'éditeur a vérifié et d'où vient le résultat.
 
-![Panneau du co-pilote après une demande d'achat : trois points à clarifier marqués À trancher, Important et Mineur, chacun avec son hypothèse retenue, la réponse, la ligne des étapes, le rapport 7/7 contrôles réussis, la relecture par rapport à la demande sans écart relevé, la ligne fournisseur, modèle, durée et date, le bouton Relancer avec et le choix du modèle, et la ligne de destination au-dessus du champ.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/fr-ia-controles.webp)
+![Panneau du co-pilote après une demande d'achat : trois points à clarifier marqués À trancher, Important et Mineur, chacun avec son hypothèse retenue, la réponse, la ligne des étapes, le rapport 7/7 contrôles réussis, la relecture par rapport à la demande sans écart relevé, la ligne fournisseur, modèle, durée et date, le bouton Relancer avec et le choix du modèle, et la ligne de destination au-dessus du champ.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-ia-controles.webp)
 
 *Points à clarifier, rapport de contrôle, traçabilité et destination, autour d'une réponse.*
 
@@ -23,7 +23,7 @@ La critique, l'autocorrection et la relecture coûtent des requêtes en plus. **
 | Chaque élément dessiné (DI) | élément du modèle jamais dessiné, forme sans dimensions, flux avec moins de deux points, élément dessiné deux fois, dessin qui renvoie à un élément absent |
 | Se rouvre dans l'éditeur (réimport bpmn-js) | avertissement de bpmn-js en relisant le document, en plus de ceux déjà relevés par le métamodèle |
 | Règles de modélisation (bpmnlint) | erreur des règles recommandées : élément isolé, début ou fin manquant, élément sans nom, passerelle superflue… (les avertissements sont comptés sans faire échouer le contrôle) |
-| Dessin lisible (chevauchements, étiquettes et tracé des flux) | deux formes qui se chevauchent ; en avertissements, sans faire échouer le contrôle : étiquette posée sur une forme ou sur une autre étiquette, flux qui traverse une étiquette, flux qui passe sous une forme qui n'est ni sa source ni sa cible, deux flux tracés l'un sur l'autre, tronçon de flux en biais, flux de séquence vers la gauche qui ne revient pas en arrière (boucle), deux flux qui partent d'une tâche ou d'un événement, ou y arrivent, au même point, plus de 50 tâches, événements et passerelles sur un même niveau (au-delà, regroupez des étapes dans des sous-processus repliés) |
+| Dessin lisible (chevauchements, étiquettes et tracé des flux) | deux formes qui se chevauchent ; en avertissements, sans faire échouer le contrôle : étiquette posée sur une forme ou sur une autre étiquette, étiquette coupée par le bord d'un pool, d'un couloir ou d'un sous-processus déplié, flux qui traverse une étiquette, y compris la sienne, flux qui passe sous une forme qui n'est ni sa source ni sa cible, deux flux tracés l'un sur l'autre, tronçon de flux en biais, flux de séquence vers la gauche qui ne revient pas en arrière (boucle), deux flux qui partent d'une tâche ou d'un événement, ou y arrivent, au même point, plus de 50 tâches, événements et passerelles sur un même niveau (au-delà, regroupez des étapes dans des sous-processus repliés) |
 
 <a id="controles-mcp"></a>
 ## Avec un agent MCP
@@ -32,4 +32,4 @@ En [version Docker](Version-Docker-et-son-serveur-MCP), comme en ligne avec un [
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.5.0). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.1). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
