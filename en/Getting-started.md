@@ -1,6 +1,6 @@
 A new diagram already holds a start, a task and an end. Build on them, or delete them.
 
-![The editor with an expense claim process: the palette on the left, the canvas, and the AI co-pilot panel open on the right.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-editeur.webp)
+![The editor with an expense claim process: the palette on the left, the canvas, and the AI co-pilot panel open on the right.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/en-editeur.webp)
 
 *The editor, with the AI co-pilot panel open on the right. The Process panel is hidden here.*
 
@@ -9,9 +9,9 @@ A new diagram already holds a start, a task and an end. Build on them, or delete
 3. Double-click to type the label.
 4. Name the file in the toolbar field. Exports use this name.
 
-Every change is kept in the browser, and reopening the page brings your work back. **FR** or **EN** switches the language, **Theme** cycles through automatic, light and dark. The help follows these choices.
+Every change is kept in your browser, and reopening the page brings your work back. **FR** or **EN** switches the language, **Theme** cycles through automatic, light and dark. The help follows these choices.
 
-BPMN 2.0 is an Object Management Group standard, adopted by ISO as ISO/IEC 19510:2013. A .bpmn file made here opens in any compliant editor or engine.
+BPMN 2.0 (Business Process Model and Notation) is an Object Management Group standard, adopted by ISO as ISO/IEC 19510:2013. A .bpmn file made here opens in any compliant editor or engine.
 
 <details>
 <summary>Why BPMN rather than a flowchart?</summary>
@@ -30,10 +30,6 @@ In draw.io, Lucidchart or Visio, a shape means whatever its author meant. In BPM
 > [!NOTE]
 > No account. Your diagrams stay in your browser, or on your server if you save them there. If you use the co-pilot, only the AI provider receives them, through your server. Your MCP agent receives them through your installation's MCP server. This version measures no traffic.
 
-![The sketch: Contract signed, five tasks in a row, Service live.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-exemple-sketch.webp)
-
-*The sketch of the SD-WAN project.*
-
 ---
 
-<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.0). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

@@ -2,11 +2,11 @@
 
 [bpmnlint](https://github.com/bpmn-io/bpmnlint) checks the diagram as you draw: a red badge for an error, an orange one for a warning. On hover, the message and the rule, with a link to its explanation. The counter, at the bottom of the canvas, totals the whole diagram, collapsed subprocesses included, and names the level of findings found elsewhere ("level “Site rollout”"). A click goes to the next finding, errors first, on the right level. The eye hides or shows the badges.
 
-![The Manage the change subprocess open, with no badge, and the counter at the bottom: 1 error, level “Site rollout”, with the eye button next to it.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-compteur-niveau.webp)
+![The Manage the change subprocess open, with no badge, and the counter at the bottom: 1 error, level “Site rollout”, with the eye button next to it.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/en-compteur-niveau.webp)
 
 *The counter says where the error is.*
 
-![The Site rollout level open, the unnamed task selected with its red badge and its message: Element is missing label/name.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-compteur-clic.webp)
+![The Site rollout level open, the unnamed task selected with its red badge and its message: Element is missing label/name.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/en-compteur-clic.webp)
 
 *The click opens the level and shows the faulty element.*
 
@@ -49,16 +49,21 @@
 
 </details>
 
-To learn the notation: the [Camunda reference](https://camunda.com/bpmn/reference/), the [BPMN 2.0 poster](https://bpm-conference.org/assets/docs/bpmn-poster/BPMN2_0_Poster_EN.pdf) (PDF) and the lessons of the YouTube channel [@mooccartopros4603](https://www.youtube.com/@mooccartopros4603) (in French).
+To learn the notation:
+
+- [Camunda BPMN reference](https://camunda.com/bpmn/reference/): each symbol and its use.
+- [Camunda Academy](https://academy.camunda.com/page/bpmn): online courses on BPMN modeling.
+- YouTube channel [@mooccartopros4603](https://www.youtube.com/@mooccartopros4603): video lessons (in French).
+- [BPMN 2.0 poster](https://bpm-conference.org/assets/docs/bpmn-poster/BPMN2_0_Poster_EN.pdf) (PDF): every symbol on one page.
 
 ## Tidy up (auto layout)
 
-**Tidy up**, at the bottom of the palette below the Palette button, lays out the whole diagram from left to right, after confirmation: useful after an import or an AI drawing. Loop backs that run along another flow or cross a shape are redrawn, and a label lying on a flow moves aside. **Undo** restores the previous layout.
+**Tidy up**, at the bottom of the palette below the Palette button, lays out the whole diagram from left to right, after confirmation: useful after an import or an AI drawing. At each gateway, the branch that leads to the most elements stays on the line, and shorter branches (rejection, abandonment) go below. Loop backs that run along another flow or cross a shape are redrawn, and a label lying on a flow moves aside. **Undo** restores the previous layout.
 
-![The version to fix, with the checking counter showing the errors.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-exemple-broken.webp)
+![The version to fix, with the checking counter showing the errors.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/en-exemple-broken.webp)
 
 *Errors reported by the checks.*
 
 ---
 
-<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.0). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

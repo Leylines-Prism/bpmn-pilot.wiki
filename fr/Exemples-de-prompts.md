@@ -1,6 +1,6 @@
 Des prompts à adapter, pour tous les fournisseurs. Le co-pilote répond dans la langue du prompt.
 
-![Diagramme dessiné par le co-pilote depuis le prompt : un pool Entreprise avec les couloirs Salarié, Manager, Achats et Comptabilité, une décision Demande acceptée ?, et des flux de messages vers un pool Fournisseur.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/docs/prompt-example.fr.png)
+![Diagramme dessiné par le co-pilote depuis le prompt : un pool Entreprise avec les couloirs Salarié, Manager, Achats et Comptabilité, une décision Demande acceptée ?, et des flux de messages vers un pool Fournisseur.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/docs/prompt-example.fr.png)
 
 *« Dessine une demande d'achat : le salarié saisit sa demande, son manager l'accepte ou la refuse. Si elle est acceptée, les achats commandent au fournisseur, puis la comptabilité paie la facture. En cas de refus, le salarié est prévenu. » Un seul message, un seul passage.*
 
@@ -102,7 +102,7 @@ Le fichier n'est téléchargé qu'au clic sur **Télécharger**, sous la répons
 **Analyse du processus**
 
 ```text
-Lis le rapport de processus, avec une simulation de 100 jetons. Propose trois améliorations du processus lui-même, avec pour chacune la modification du diagramme et l'effet attendu. Ne modifie rien.
+Lis le rapport de processus, avec une simulation de 100 instances. Propose trois améliorations du processus lui-même, avec pour chacune la modification du diagramme et l'effet attendu. Ne modifie rien.
 ```
 
 **Documentation des activités**
@@ -171,10 +171,10 @@ Pour finir : vérifie le diagramme, corrige ce qui échoue et résume le process
 
 </details>
 
-![La version 2 : pool Client relié par des flux de messages, couloir Automatisation (agent IA) et sous-processus Gérer le change.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/fr-exemple-v2.webp)
+![La version 2 : pool Client relié par des flux de messages, couloir Automatisation (agent IA) et sous-processus Gérer le change.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/fr-exemple-v2.webp)
 
 *La version 2, deux pools et un sous-processus.*
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.4.8). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.0). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

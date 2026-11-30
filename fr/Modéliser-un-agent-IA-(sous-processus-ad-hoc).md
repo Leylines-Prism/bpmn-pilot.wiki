@@ -5,7 +5,7 @@ BPMN 2.0 a déjà la forme d'une étape confiée à un agent IA : le sous-proces
 3. Décrivez dans la documentation ce que l'agent décide seul et ce qui lui est interdit.
 4. **Compléter le motif** ajoute ce qui manque : une revue humaine juste après l'étape, et une minuterie en bordure qui mène à un traitement manuel.
 
-![Le sous-processus ad hoc Qualifier la demande, marqué de la pastille Agent IA, avec trois tâches de service à l'intérieur : Lire les pièces jointes, Consulter le fichier client, Calculer le score. Après lui, la tâche utilisateur Revoir la proposition de l'agent ; en bordure, une minuterie Délai dépassé mène à Traiter à la main. À droite, le groupe Agent IA du panneau, case cochée, avec la mention Revue et sortie en place.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/fr-agent-ia.webp)
+![Le sous-processus ad hoc Qualifier la demande, marqué de la pastille Agent IA, avec trois tâches de service à l'intérieur : Lire les pièces jointes, Consulter le fichier client, Calculer le score. Après lui, la tâche utilisateur Revoir la proposition de l'agent ; en bordure, une minuterie Délai dépassé mène à Traiter à la main. À droite, le groupe Agent IA du panneau, case cochée, avec la mention Revue et sortie en place.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/fr-agent-ia.webp)
 
 *Une étape d'agent IA complétée : ses outils, la revue par une personne et la sortie sur délai.*
 
@@ -13,4 +13,4 @@ La [vérification](Vérifier-et-ranger) signale une étape sans revue humaine ou
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.4.8). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.0). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

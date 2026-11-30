@@ -1,11 +1,11 @@
 Around each answer, the co-pilot shows what it understood, what the editor checked and where the result comes from.
 
-![AI co-pilot panel after a purchase request: three points to clarify marked To decide, Important and Minor, each with the assumption used, the answer, the steps line, the report 7/7 checks passed, the comparison with the request with no difference found, the provider, model, duration and date line, the Retry with button and its model choice, and the destination line above the input.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.4.8/src/help/img/en-ia-controles.webp)
+![AI co-pilot panel after a purchase request: three points to clarify marked To decide, Important and Minor, each with the assumption used, the answer, the steps line, the report 7/7 checks passed, the comparison with the request with no difference found, the provider, model, duration and date line, the Retry with button and its model choice, and the destination line above the input.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.0/src/help/img/en-ia-controles.webp)
 
 *Points to clarify, check report, traceability and destination, around an answer.*
 
 - **Request review.** Before drawing a long description or a file, the model lists what is unclear or missing (actors, trigger, exceptions, delays). It knows the open diagram and the end of the chat: a request to change the diagram is not judged incomplete. Folded, the review fits on one line ("3 points to clarify, of which 1 to decide"); **Show** gives each point, with its severity (*To decide*, *Important*, *Minor*), the question and the assumption used. The diagram is drawn with these assumptions: answer in your next message to change one.
-- **Steps.** Under the answer, one line sums up what the co-pilot did ("overall drawing · layout"). A click gives the detail, and the technical error of a step the editor refused. While it works, the status line names the current step and the time spent.
+- **Steps.** Under the answer, one line sums up what the co-pilot did ("overall drawing · layout"). A click gives the detail, and the technical error of a step the editor refused, or a step [you declined](AI-co-pilot#copilot-consent). While it works, the status line names the current step and the time spent.
 - **Check report.** After each change, the editor checks the diagram itself, with no AI, through seven checks (table below). bpmnlint warnings show in orange ("7/7 checks passed · 1 warning"); a click on a named element shows it on the canvas.
 - **Follow-ups.** A decision table written by the co-pilot opens with **Open the table**, an exported file downloads with **Download**, under the answer.
 - **Self-correction.** If a check fails, the model fixes it, two rounds at most. A fix that improves nothing is dropped.
@@ -23,7 +23,7 @@ Review, self-correction and comparison cost extra requests. **Review the request
 | Every element drawn (DI) | model element never drawn, shape without bounds, flow with fewer than two points, element drawn twice, drawing pointing to a missing element |
 | Opens again in the editor (bpmn-js reimport) | bpmn-js warning when reading the document again, beyond those already raised by the metamodel |
 | Modeling rules (bpmnlint) | error from the recommended rules: isolated element, missing start or end, element without a name, superfluous gateway… (warnings are counted without failing the check) |
-| Readable drawing (overlaps and labels) | two shapes that overlap; as warnings, without failing the check: label lying on a shape or on another label, flow crossing a label |
+| Readable drawing (overlaps, labels and flow routes) | two shapes that overlap; as warnings, without failing the check: label lying on a shape or on another label, flow crossing a label, flow passing under a shape that is neither its source nor its target, two flows drawn on top of each other, slanted flow segment, sequence flow going leftward without looping back, two flows leaving or reaching a task or an event at the same point, more than 50 tasks, events and gateways on one level (above that, group steps into collapsed sub-processes) |
 
 <a id="checks-mcp"></a>
 ## With an MCP agent
@@ -32,4 +32,4 @@ In the [Docker version](Docker-version-and-its-MCP-server), and online with a [l
 
 ---
 
-<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.0). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

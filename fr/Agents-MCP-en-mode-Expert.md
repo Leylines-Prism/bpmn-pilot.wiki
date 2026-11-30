@@ -1,7 +1,7 @@
 En [version Docker](Version-Docker-et-son-serveur-MCP), comme en ligne avec un [agent local](Connecter-votre-agent-IA-(MCP)), un agent MCP dispose aussi de ces outils, que le mode Expert soit allumé ou non dans l'onglet :
 
-- `get_process_report` : le rapport en Markdown, avec ou sans 100 jetons simulés ;
-- `update_elements` : documentation, personne assignée, systèmes, RACI, potentiel d'IA, risques, contrôles et exigences, récits utilisateur et critères d'acceptation, probabilités, et la fiche d'identité du processus sur la racine du diagramme ;
+- `get_process_report` : le rapport en Markdown, avec ou sans 100 instances simulées ;
+- `update_elements` : documentation, personne assignée, systèmes, RACI, potentiel d'IA, risques, contrôles et exigences, récits utilisateur et critères d'acceptation, probabilités, identifiants lisibles (`newId`), et la fiche d'identité du processus sur la racine du diagramme ;
 - `export_diagram` : en plus du diagramme, le rapport, les fiches de procédure, la page de documentation, la matrice RACI, les récits, les décisions, les formulaires et les fichiers pour Camunda ;
 - `set_report_commentary` : l'analyse du processus ;
 - `get_decisions`, `set_decision_table`, `link_decision`, `test_decision` : les tables de décision ;
@@ -12,4 +12,4 @@ Six prompts MCP reprennent ces fonctions : `propose_probabilities`, `rate_ai_pot
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.4.8). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.0). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

@@ -1,7 +1,7 @@
 In the [Docker version](Docker-version-and-its-MCP-server), and online with a [local agent](Connect-your-AI-agent-(MCP)), an MCP agent also has these tools, whether Expert mode is on in the tab or not:
 
-- `get_process_report`: the report in Markdown, with or without 100 simulated tokens;
-- `update_elements`: documentation, assignee, systems, RACI, AI potential, risks, controls and requirements, user stories and acceptance criteria, probabilities, and the process identity on the diagram root;
+- `get_process_report`: the report in Markdown, with or without 100 simulated instances;
+- `update_elements`: documentation, assignee, systems, RACI, AI potential, risks, controls and requirements, user stories and acceptance criteria, probabilities, readable ids (`newId`), and the process identity on the diagram root;
 - `export_diagram`: besides the diagram, the report, the procedure sheets, the documentation page, the RACI matrix, the user stories, the decisions, the forms and the files for Camunda;
 - `set_report_commentary`: the process analysis;
 - `get_decisions`, `set_decision_table`, `link_decision`, `test_decision`: decision tables;
@@ -12,4 +12,4 @@ Six MCP prompts cover these functions: `propose_probabilities`, `rate_ai_potenti
 
 ---
 
-<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.0). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

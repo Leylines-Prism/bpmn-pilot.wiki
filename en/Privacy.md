@@ -20,6 +20,8 @@ An agent connected through MCP, separate from the co-pilot, reads and edits the 
 
 This version measures no traffic and loads no third-party script.
 
+This version has no user accounts: do not expose it on the internet (see [Access from your other devices](Docker-version-and-its-MCP-server#docker-network)).
+
 ---
 
-<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.0). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

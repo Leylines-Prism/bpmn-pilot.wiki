@@ -30,11 +30,11 @@ Yes: drawing, checks, simulation, saving and exports work without a key.
 
 *Online version:*
 
-They live in a single browser, on a single device: absent elsewhere, in private browsing or after clearing the site data. Export to .bpmn what you want to keep.
+They live only in your browser, on your device: absent elsewhere, in private browsing or after clearing the site data. Export to .bpmn what you want to keep.
 
 *Docker version:*
 
-Those in This browser only show there, and not in private browsing or after clearing the site data. Those on the Server open everywhere.
+Those in **This browser** only show in your browser, and not in private browsing or after clearing the site data. Those on the Server open everywhere.
 
 </details>
 
@@ -97,4 +97,4 @@ Yes: Camunda Modeler, Bizagi, Signavio and any BPMN 2.0 compliant tool.
 
 ---
 
-<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.0). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

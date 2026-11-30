@@ -9,4 +9,4 @@ BPMN-Pilot is free, with no subscription. If the editor is useful to you, a coff
 
 ---
 
-<sub>Page generated from the editor's help (v1.4.8). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.0). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

@@ -30,11 +30,11 @@ Oui : dessin, vérification, simulation, enregistrement et exports fonctionnent 
 
 *Version en ligne :*
 
-Ils sont dans un seul navigateur, sur un seul appareil : absents ailleurs, en navigation privée ou après un effacement des données du site. Exportez en .bpmn ce que vous voulez garder.
+Ils ne sont que dans votre navigateur, sur votre appareil : absents ailleurs, en navigation privée ou après un effacement des données du site. Exportez en .bpmn ce que vous voulez garder.
 
 *Version Docker :*
 
-Ceux de Ce navigateur ne s'affichent que là, et pas en navigation privée ni après un effacement des données du site. Ceux du Serveur s'ouvrent partout.
+Ceux de **Ce navigateur** ne s'affichent que dans votre navigateur, et pas en navigation privée ni après un effacement des données du site. Ceux du Serveur s'ouvrent partout.
 
 </details>
 
@@ -97,4 +97,4 @@ Oui : Camunda Modeler, Bizagi, Signavio et tout outil conforme à BPMN 2.0.
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.4.8). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.0). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

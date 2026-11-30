@@ -14,10 +14,12 @@
 - [Couleurs et texte](Couleurs-et-texte)
 - [Vérifier et ranger](Vérifier-et-ranger)
 - [Enregistrer et Mes diagrammes](Enregistrer-et-Mes-diagrammes)
+- [Où vit votre travail (stockage du navigateur)](Où-vit-votre-travail-(stockage-du-navigateur))
+- [Versions nommées](Versions-nommées)
 - [Carte à plusieurs niveaux (activité d'appel)](Carte-à-plusieurs-niveaux-(activité-d'appel))
 - [Ouvrir, importer, exporter (XML, SVG, PNG, PDF, draw.io)](Ouvrir,-importer,-exporter-(XML,-SVG,-PNG,-PDF,-draw.io))
 - [Présenter](Présenter)
-- [Documenter les éléments (bpmn:documentation)](Documenter-les-éléments-(bpmn-documentation))
+- [Documenter les éléments](Documenter-les-éléments)
 - [Panneau Processus](Panneau-Processus)
 - [Modéliser un agent IA (sous-processus ad hoc)](Modéliser-un-agent-IA-(sous-processus-ad-hoc))
 - [Co-pilote IA](Co-pilote-IA)
@@ -51,4 +53,4 @@
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.4.8). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.0). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

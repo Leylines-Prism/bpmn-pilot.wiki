@@ -20,6 +20,8 @@ Un agent connecté par MCP, distinct du Co-pilote, lit et modifie le diagramme p
 
 Cette version ne mesure pas sa fréquentation et ne charge aucun script tiers.
 
+Cette version n'a pas de comptes utilisateurs : ne l'exposez pas sur Internet (voir [Accès depuis vos autres appareils](Version-Docker-et-son-serveur-MCP#docker-reseau)).
+
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.4.8). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.0). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
