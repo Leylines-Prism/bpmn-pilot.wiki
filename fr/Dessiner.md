@@ -14,7 +14,7 @@ En haut, les outils main , lasso , espace et connexion . Dessous, les formes : �
 
 Un point orange sur le bouton signale une palette réduite. Le profil ne change pas le diagramme : un élément déjà dessiné reste tel quel, et le co-pilote IA garde tous ses outils. Le choix est retenu dans votre navigateur.
 
-![Le menu Éléments proposés ouvert depuis le bas de la palette, avec les profils Essentiel, Logigramme (coché), Complète et Camunda 8, au-dessus de la palette du profil Logigramme.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-profils-palette.webp)
+![Le menu Éléments proposés ouvert depuis le bas de la palette, avec les profils Essentiel, Logigramme (coché), Complète et Camunda 8, au-dessus de la palette du profil Logigramme.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-profils-palette.webp)
 
 *Le choix du profil, et la palette Logigramme avec son point orange.*
 
@@ -40,7 +40,7 @@ Le menu contextuel d'une forme ajoute à la suite une étape, une décision ou u
 
 Au [Co-pilote IA](Co-pilote-IA) ou à un agent MCP, demandez « un logigramme » : il donne leur forme aux éléments qu'il pose.
 
-![Un logigramme de traitement de commande : Début, Commande reçue (entrée / sortie), Saisir la commande (saisie manuelle), la décision En stock ? avec ses branches Oui et Non, Bon de livraison (document), Expédier le colis, Base des stocks, Fin, et sur la branche Non le sous-programme Commander au fournisseur et la préparation Réserver un quai, qui reboucle sur la décision. À gauche, la palette du profil Logigramme ; à droite de la forme sélectionnée, son menu contextuel.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-logigramme.webp)
+![Un logigramme de traitement de commande : Début, Commande reçue (entrée / sortie), Saisir la commande (saisie manuelle), la décision En stock ? avec ses branches Oui et Non, Bon de livraison (document), Expédier le colis, Base des stocks, Fin, et sur la branche Non le sous-programme Commander au fournisseur et la préparation Réserver un quai, qui reboucle sur la décision. À gauche, la palette du profil Logigramme ; à droite de la forme sélectionnée, son menu contextuel.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-logigramme.webp)
 
 *Un logigramme, la palette du profil et le menu contextuel d'une forme.*
 
@@ -57,7 +57,7 @@ Il apparaît à côté de l'élément sélectionné. Pour une tâche :
 - **Choisir la couleur** et **Mise en forme du texte** : voir [Couleurs et texte](Couleurs-et-texte).
 - **Copier le style** retient fond, contour, police et couleur du texte. **Coller le style** les applique à la sélection.
 
-![Menu contextuel d'une tâche sélectionnée : éléments à ajouter, connexion, changement de type, couleur, texte, copie du style et suppression.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-menu-contextuel.webp)
+![Menu contextuel d'une tâche sélectionnée : éléments à ajouter, connexion, changement de type, couleur, texte, copie du style et suppression.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-menu-contextuel.webp)
 
 *Le menu contextuel d'une tâche sélectionnée.*
 
@@ -68,7 +68,7 @@ L'outil lasso, ou la touche <kbd>L</kbd>, trace un cadre : tout ce qui y tient e
 
 **Aligner les éléments** aligne les bords gauches, les centres ou les bords droits, puis les hauts, les milieux ou les bas. Il répartit aussi les éléments à intervalles égaux, à partir de trois. Pour remettre droite une rangée, prenez **Centrer verticalement** ; pour une colonne, **Centrer horizontalement**. Une option grisée empilerait des éléments les uns sur les autres, ou ferait sortir un élément de son participant ou de son sous-processus : son infobulle dit pourquoi. Les couloirs ne s'alignent pas : ils suivent leur participant. **Annuler** revient en une fois à l'état d'avant.
 
-![Quatre éléments en rangée sélectionnés au lasso, et le menu Aligner les éléments : Aligner à gauche, Centrer horizontalement et Aligner à droite sont grisés, les autres options restent disponibles.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-aligner.webp)
+![Quatre éléments en rangée sélectionnés au lasso, et le menu Aligner les éléments : Aligner à gauche, Centrer horizontalement et Aligner à droite sont grisés, les autres options restent disponibles.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-aligner.webp)
 
 *Une rangée sélectionnée au lasso : les options qui l'empileraient sont grisées.*
 
@@ -117,10 +117,10 @@ Sur Mac, <kbd>Cmd</kbd> remplace <kbd>Ctrl</kbd>.
 
 **Ouvrir la minicarte**, en haut à droite du canevas, montre le schéma entier, centrée sur la vue en cours et à son zoom. Faites glisser le cadre orange pour vous déplacer, ou cliquez à l'endroit voulu. Sur un canevas étroit, ce bouton et **Présentation** n'affichent que leur pictogramme ; leur nom reste dans l'infobulle.
 
-![Le processus en quatre couloirs, avec les passerelles Sites prêts ? et Post-checks OK ? et leurs boucles.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-exemple-lanes.webp)
+![Le processus en quatre couloirs, avec les passerelles Sites prêts ? et Post-checks OK ? et leurs boucles.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-exemple-lanes.webp)
 
 *Quatre couloirs, deux décisions, deux boucles.*
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.5.1). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.2). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

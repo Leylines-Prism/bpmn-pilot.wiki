@@ -97,4 +97,4 @@ Yes: Camunda Modeler, Bizagi, Signavio and any BPMN 2.0 compliant tool.
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.1). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.2). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

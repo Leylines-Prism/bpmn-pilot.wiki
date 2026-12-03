@@ -1,6 +1,6 @@
 Autour de chaque réponse, le co-pilote montre ce qu'il a compris, ce que l'éditeur a vérifié et d'où vient le résultat.
 
-![Panneau du co-pilote après une demande d'achat : trois points à clarifier marqués À trancher, Important et Mineur, chacun avec son hypothèse retenue, la réponse, la ligne des étapes, le rapport 7/7 contrôles réussis, la relecture par rapport à la demande sans écart relevé, la ligne fournisseur, modèle, durée et date, le bouton Relancer avec et le choix du modèle, et la ligne de destination au-dessus du champ.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-ia-controles.webp)
+![Panneau du co-pilote après une demande d'achat : trois points à clarifier marqués À trancher, Important et Mineur, chacun avec son hypothèse retenue, la réponse, la ligne des étapes, le rapport 7/7 contrôles réussis, la relecture par rapport à la demande sans écart relevé, la ligne fournisseur, modèle, durée et date, le bouton Relancer avec et le choix du modèle, et la ligne de destination au-dessus du champ.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-ia-controles.webp)
 
 *Points à clarifier, rapport de contrôle, traçabilité et destination, autour d'une réponse.*
 
@@ -32,4 +32,4 @@ En [version Docker](Version-Docker-et-son-serveur-MCP), comme en ligne avec un [
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.5.1). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.2). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

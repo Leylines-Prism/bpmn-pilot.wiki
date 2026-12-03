@@ -9,7 +9,7 @@ Le groupe **Général** donne le **Nom** affiché, l'**Identifiant** technique (
 
 Le processus principal a lui aussi un **Nom** : cliquez sur le fond du canevas, le panneau montre le processus avec le groupe **Général** ouvert. Tant que ce nom est vide, le fil d'Ariane des sous-processus repliés, le **Plan** et l'en-tête du panneau affichent le nom du diagramme, en italique. Le crayon, au survol du premier maillon du fil d'Ariane ou de la ligne du processus dans le Plan, ouvre directement ce champ. Le nom est enregistré dans le fichier .bpmn (attribut `name` de `bpmn:process`) et repris par les autres outils BPMN. Avec des pools, c'est le nom de chaque pool qui s'affiche.
 
-![Le Plan du diagramme ouvert, la ligne du processus en italique « Achat » avec le crayon à droite, et le panneau Processus qui affiche le même nom en italique au-dessus du champ Nom vide.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-nom-processus.webp)
+![Le Plan du diagramme ouvert, la ligne du processus en italique « Achat » avec le crayon à droite, et le panneau Processus qui affiche le même nom en italique au-dessus du champ Nom vide.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-nom-processus.webp)
 
 *Processus sans nom : le nom du diagramme en italique, et le crayon pour le nommer.*
 
@@ -34,18 +34,18 @@ Le couloir dit quel service agit. Pour chaque activité, précisez **Assigné à
 
 Sur un flux qui sort d'une passerelle exclusive ou inclusive, **Condition** reçoit la règle en clair (« Montant < 3000 »). Elle est écrite dans l'élément standard `conditionExpression`, et l'[export pour Camunda](Export-pour-Camunda-(8-et-7)) la traduit pour le moteur.
 
-![Panneau Processus de la tâche Rédiger le HLD et le LLD : Assigné à Karim Benali, Systèmes utilisés Orchestrateur SD-WAN, IPAM, wiki, groupe Responsabilités (RACI) avec Approbateur Responsable ingénierie, Consultés Sécurité et Informés Client, puis, sous le filet Mode Expert, Simulation de jetons replié, le groupe Potentiel d'IA avec l'évaluation Assistée par IA et sa raison, et Risques et conformité replié.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-panneau-raci.webp)
+![Panneau Processus de la tâche Rédiger le HLD et le LLD : Assigné à Karim Benali, Systèmes utilisés Orchestrateur SD-WAN, IPAM, wiki, groupe Responsabilités (RACI) avec Approbateur Responsable ingénierie, Consultés Sécurité et Informés Client, puis, sous le filet Mode Expert, Simulation de jetons replié, le groupe Potentiel d'IA avec l'évaluation Assistée par IA et sa raison, et Risques et conformité replié.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-panneau-raci.webp)
 
 *Assigné à, Systèmes utilisés, RACI et, en mode Expert, le potentiel d'IA.*
 
-![Panneau Processus du flux Oui sortant de la décision : le champ Condition contient Montant &lt; 3000.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-condition-flux.webp)
+![Panneau Processus du flux Oui sortant de la décision : le champ Condition contient Montant &lt; 3000.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-condition-flux.webp)
 
 *La condition en clair d'une branche.*
 
-![Le processus documenté : la pastille de documentation sur les tâches.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-exemple-documented.webp)
+![Le processus documenté : la pastille de documentation sur les tâches.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-exemple-documented.webp)
 
 *Le processus documenté.*
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.5.1). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.2). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

@@ -5,7 +5,7 @@ BPMN 2.0 already has a shape for a step handed to an AI agent: the ad-hoc sub-pr
 3. Describe in the documentation what the agent decides alone and what it must not do.
 4. **Complete the pattern** adds what is missing: a human review right after the step, and a boundary timer leading to manual handling.
 
-![The ad-hoc sub-process Qualify the request, marked with the AI agent badge, with three service tasks inside: Read the attachments, Look up the customer file, Compute the score. After it, the user task Review the agent's proposal; on its boundary, a Time limit exceeded timer leads to Handle it manually. On the right, the AI agent group of the panel, box ticked, with the note Review and exit are in place.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/en-agent-ia.webp)
+![The ad-hoc sub-process Qualify the request, marked with the AI agent badge, with three service tasks inside: Read the attachments, Look up the customer file, Compute the score. After it, the user task Review the agent's proposal; on its boundary, a Time limit exceeded timer leads to Handle it manually. On the right, the AI agent group of the panel, box ticked, with the note Review and exit are in place.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/en-agent-ia.webp)
 
 *A completed AI agent step: its tools, the review by a person and the exit on a time limit.*
 
@@ -13,4 +13,4 @@ The [checks](Check-and-tidy-up) flag a step without human review or without a fa
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.1). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.2). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

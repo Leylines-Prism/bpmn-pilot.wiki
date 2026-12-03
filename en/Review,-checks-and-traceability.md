@@ -1,6 +1,6 @@
 Around each answer, the co-pilot shows what it understood, what the editor checked and where the result comes from.
 
-![AI co-pilot panel after a purchase request: three points to clarify marked To decide, Important and Minor, each with the assumption used, the answer, the steps line, the report 7/7 checks passed, the comparison with the request with no difference found, the provider, model, duration and date line, the Retry with button and its model choice, and the destination line above the input.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/en-ia-controles.webp)
+![AI co-pilot panel after a purchase request: three points to clarify marked To decide, Important and Minor, each with the assumption used, the answer, the steps line, the report 7/7 checks passed, the comparison with the request with no difference found, the provider, model, duration and date line, the Retry with button and its model choice, and the destination line above the input.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/en-ia-controles.webp)
 
 *Points to clarify, check report, traceability and destination, around an answer.*
 
@@ -32,4 +32,4 @@ In the [Docker version](Docker-version-and-its-MCP-server), and online with a [l
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.1). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.2). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

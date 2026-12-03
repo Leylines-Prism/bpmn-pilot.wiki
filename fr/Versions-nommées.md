@@ -6,7 +6,7 @@ Une version est un jalon nommé d'un diagramme de Mes diagrammes, comme « v1 va
 
 Sur une [carte à plusieurs niveaux](Carte-à-plusieurs-niveaux-(activité-d'appel)), la case **Toute la carte** enregistre la même version sur chaque niveau en une fois. Restaurer cette version remet toute la carte dans son état de ce jour-là. Le [pack du projet](Ouvrir,-importer,-exporter-(XML,-SVG,-PNG,-PDF,-draw.io)#pack-du-projet) emporte les versions de chaque niveau et les rend quand on le rouvre.
 
-![Fenêtre Versions du diagramme Achat interne : champs Nom de la version et Note, case Toute la carte, et deux versions, dont une enregistrée sur toute la carte.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-versions.webp)
+![Fenêtre Versions du diagramme Achat interne : champs Nom de la version et Note, case Toute la carte, et deux versions, dont une enregistrée sur toute la carte.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-versions.webp)
 
 *Deux jalons, dont un posé sur toute la carte.*
 
@@ -24,4 +24,4 @@ Un agent relié par MCP peut aussi poser un jalon avant une refonte (outil `save
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.5.1). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.2). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

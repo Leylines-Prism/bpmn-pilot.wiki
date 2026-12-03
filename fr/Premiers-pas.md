@@ -1,6 +1,6 @@
 Un nouveau diagramme contient déjà un début, une tâche et une fin. Partez de là, ou effacez-les.
 
-![L'éditeur avec un processus de note de frais : la palette à gauche, le canevas, et le panneau du co-pilote IA ouvert à droite.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-editeur.webp)
+![L'éditeur avec un processus de note de frais : la palette à gauche, le canevas, et le panneau du co-pilote IA ouvert à droite.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-editeur.webp)
 
 *L'éditeur, avec le panneau du co-pilote IA ouvert à droite. Le panneau Processus est masqué ici.*
 
@@ -32,4 +32,4 @@ Dans draw.io, Lucidchart ou Visio, une forme veut dire ce que son auteur a voulu
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.5.1). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.2). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

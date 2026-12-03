@@ -1,6 +1,6 @@
 Prompts to adapt, for every provider. The co-pilot answers in the prompt's language.
 
-![Diagram drawn by the co-pilot from the prompt: a Company pool with Employee, Manager, Purchasing and Accounting lanes, a Request approved? decision, and message flows to a Supplier pool.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/docs/prompt-example.png)
+![Diagram drawn by the co-pilot from the prompt: a Company pool with Employee, Manager, Purchasing and Accounting lanes, a Request approved? decision, and message flows to a Supplier pool.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/docs/prompt-example.png)
 
 *"Draw a purchase request: the employee enters the request, their manager accepts or rejects it. If accepted, purchasing orders from the supplier, then accounting pays the invoice. If rejected, the employee is told." One message, one pass.*
 
@@ -171,10 +171,10 @@ To finish: check the diagram, fix what fails and sum up the process in five line
 
 </details>
 
-![Version 2: Customer pool linked by message flows, Automation (AI agent) lane and Manage the change subprocess.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/en-exemple-v2.webp)
+![Version 2: Customer pool linked by message flows, Automation (AI agent) lane and Manage the change subprocess.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/en-exemple-v2.webp)
 
 *Version 2, two pools and a subprocess.*
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.1). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.2). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

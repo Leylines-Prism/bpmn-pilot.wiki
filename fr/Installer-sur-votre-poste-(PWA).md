@@ -5,7 +5,7 @@ Installé, BPMN-Pilot s'ouvre dans sa propre fenêtre, depuis le menu Démarrer,
 - **iPhone et iPad :** **Partager**, **Sur l'écran d'accueil**.
 - **Firefox** sur ordinateur n'installe pas les PWA.
 
-![Bout droit de la barre d'outils : Aide, thème, langue, puis le bouton Installer, en dernier.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-installer.webp)
+![Bout droit de la barre d'outils : Aide, thème, langue, puis le bouton Installer, en dernier.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-installer.webp)
 
 *Le bouton Installer, dans Chrome et Edge. Il disparaît une fois la PWA installée.*
 
@@ -16,7 +16,7 @@ Installé, BPMN-Pilot s'ouvre dans sa propre fenêtre, depuis le menu Démarrer,
 
 Après une première visite, l'éditeur et l'aide s'ouvrent sans réseau. Le co-pilote, lui, en a besoin. Quand une version sort, un bandeau propose de **Recharger**, sans perdre le diagramme en cours.
 
-![Bandeau sous la barre d'outils : une nouvelle version de BPMN-Pilot est disponible, avec un bouton Recharger et une croix.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.1/src/help/img/fr-mise-a-jour.webp)
+![Bandeau sous la barre d'outils : une nouvelle version de BPMN-Pilot est disponible, avec un bouton Recharger et une croix.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-mise-a-jour.webp)
 
 *Le bandeau d'une nouvelle version. La croix le ferme : la nouvelle version s'applique à la prochaine ouverture de l'éditeur.*
 
@@ -29,4 +29,4 @@ La version Docker s'installe sur localhost ou en HTTPS. Elle ne fonctionne pas h
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.5.1). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.2). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
