@@ -21,4 +21,4 @@ The messages are Camunda's, in English. For Camunda 7, the published rule set on
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.2). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.3). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

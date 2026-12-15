@@ -14,7 +14,7 @@ At the top, the hand , lasso , space and connect tools. Below, the shapes: event
 
 An orange dot on the button flags a narrowed palette. The profile does not change the diagram: an element already drawn stays as it is, and the AI co-pilot keeps all its tools. The choice is kept in your browser.
 
-![The Elements offered menu opened from the bottom of the palette, with the Essential, Flowchart (checked), Full and Camunda 8 profiles, above the palette of the Flowchart profile.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/en-profils-palette.webp)
+![The Elements offered menu opened from the bottom of the palette, with the Essential, Flowchart (checked), Full and Camunda 8 profiles, above the palette of the Flowchart profile.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/src/help/img/en-profils-palette.webp)
 
 *Choosing the profile, and the Flowchart palette with its orange dot.*
 
@@ -40,7 +40,7 @@ The context pad of a shape appends a step, a decision or an end, already connect
 
 Ask the [AI co-pilot](AI-co-pilot) or an MCP agent for "a flowchart": it gives their shape to the elements it adds.
 
-![An order handling flowchart: Start, Order received (input / output), Enter the order (manual input), the decision In stock? with its Yes and No branches, Delivery note (document), Ship the parcel, Stock database, End, and on the No branch the subroutine Order from supplier and the preparation Book a dock, which loops back to the decision. On the left, the palette of the Flowchart profile; next to the selected shape, its context pad.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/en-logigramme.webp)
+![An order handling flowchart: Start, Order received (input / output), Enter the order (manual input), the decision In stock? with its Yes and No branches, Delivery note (document), Ship the parcel, Stock database, End, and on the No branch the subroutine Order from supplier and the preparation Book a dock, which loops back to the decision. On the left, the palette of the Flowchart profile; next to the selected shape, its context pad.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/src/help/img/en-logigramme.webp)
 
 *A flowchart, the palette of the profile and the context pad of a shape.*
 
@@ -57,7 +57,7 @@ It appears next to the selected element. For a task:
 - **Set color** and **Text formatting**: see [Colors and text](Colors-and-text).
 - **Copy style** remembers fill, stroke, font and text color. **Paste style** applies them to the selection.
 
-![Context menu of a selected task: elements to append, connect, change type, color, text, copy style and delete.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/en-menu-contextuel.webp)
+![Context menu of a selected task: elements to append, connect, change type, color, text, copy style and delete.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/src/help/img/en-menu-contextuel.webp)
 
 *The context menu of a selected task.*
 
@@ -68,7 +68,7 @@ The lasso tool, or the <kbd>L</kbd> key, draws a frame: everything that fits ent
 
 **Align elements** lines up left edges, centers or right edges, then tops, middles or bottoms. It also spaces elements evenly, from three upwards. To straighten a row, pick **Align elements middle**; for a column, **Align elements center**. A greyed-out option would stack elements on top of each other, or move an element out of its pool or sub-process: its tooltip says why. Lanes are not aligned: they follow their pool. **Undo** goes back to the previous state in one step.
 
-![Four elements in a row selected with the lasso, and the Align elements menu: align left, center and right are greyed out, the other options remain available.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/en-aligner.webp)
+![Four elements in a row selected with the lasso, and the Align elements menu: align left, center and right are greyed out, the other options remain available.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/src/help/img/en-aligner.webp)
 
 *A row selected with the lasso: the options that would stack it are greyed out.*
 
@@ -117,10 +117,10 @@ On a Mac, <kbd>Cmd</kbd> replaces <kbd>Ctrl</kbd>.
 
 **Open minimap**, at the top right of the canvas, shows the whole diagram, centered on the current view and its zoom. Drag the orange frame to move around, or click where you want to go. On a narrow canvas, this button and **Presentation** show only their icon; their name stays in the tooltip.
 
-![The process in four lanes, with the Sites ready? and Post-checks passed? gateways and their loops.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/en-exemple-lanes.webp)
+![The process in four lanes, with the Sites ready? and Post-checks passed? gateways and their loops.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/src/help/img/en-exemple-lanes.webp)
 
 *Four lanes, two decisions, two loops.*
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.2). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.3). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

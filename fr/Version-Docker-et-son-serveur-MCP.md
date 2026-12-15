@@ -25,7 +25,7 @@ Par défaut, l'agent dessine dans un onglet ouvert de l'éditeur. Avec `docker-c
 
 Si vous ouvrez l'éditeur pendant ce temps, un bandeau le signale. **Ouvrir** charge le diagramme dans votre onglet, et l'agent y poursuit son travail ; sans ce clic, il ne touche jamais à votre diagramme. Si votre onglet utilise le co-pilote par clé API, l'agent reste dans l'onglet invisible : chaque IA a son diagramme. Avec l'option `returnFile`, `export_diagram` renvoie le fichier à l'agent.
 
-![Bandeau en haut du canevas : L'agent dessine « Agent 2026-11-29 10h10 » sans éditeur ouvert, avec un bouton Ouvrir et une croix.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-bandeau-agent.webp)
+![Bandeau en haut du canevas : L'agent dessine « Agent 2026-11-29 10h10 » sans éditeur ouvert, avec un bouton Ouvrir et une croix.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/src/help/img/fr-bandeau-agent.webp)
 
 *Le bandeau qui annonce un diagramme dessiné sans éditeur ouvert.*
 
@@ -58,4 +58,4 @@ L'installation est décrite dans le [README du projet](https://github.com/Leylin
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.5.2). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.3). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

@@ -25,4 +25,4 @@ Each key is tied to the address you entered it for. If the provider address chan
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.2). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.3). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

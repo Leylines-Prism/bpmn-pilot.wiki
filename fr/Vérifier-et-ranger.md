@@ -2,11 +2,11 @@
 
 [bpmnlint](https://github.com/bpmn-io/bpmnlint) relit le diagramme pendant que vous dessinez : pastille rouge pour une erreur, orange pour un avertissement. Au survol, le message et la règle, avec un lien vers son explication. Le compteur, en bas du canevas, totalise tout le diagramme, sous-processus repliés compris, et nomme le niveau des constats situés ailleurs (niveau « Mise en service »). Un clic mène au constat suivant, erreurs d'abord, sur le bon niveau. L'œil masque ou affiche les pastilles.
 
-![Le sous-processus Gérer le change ouvert, sans pastille, et le compteur en bas : 1 erreur, niveau « Mise en service SD-WAN », avec le bouton œil à côté.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-compteur-niveau.webp)
+![Le sous-processus Gérer le change ouvert, sans pastille, et le compteur en bas : 1 erreur, niveau « Mise en service SD-WAN », avec le bouton œil à côté.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/src/help/img/fr-compteur-niveau.webp)
 
 *Le compteur dit où est l'erreur.*
 
-![Le niveau Mise en service SD-WAN ouvert, la tâche sans nom sélectionnée avec sa pastille rouge et son message : Il manque un libellé à cet élément.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-compteur-clic.webp)
+![Le niveau Mise en service SD-WAN ouvert, la tâche sans nom sélectionnée avec sa pastille rouge et son message : Il manque un libellé à cet élément.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/src/help/img/fr-compteur-clic.webp)
 
 *Le clic ouvre le niveau et montre l'élément fautif.*
 
@@ -60,10 +60,10 @@ Pour apprendre la notation :
 
 **Ranger**, en bas de la palette sous le bouton Palette, redispose tout le schéma de gauche à droite, après confirmation : utile après un import ou un dessin de l'IA. À chaque passerelle, la branche qui mène au plus grand nombre d'éléments reste sur la ligne, et les branches plus courtes (rejet, abandon) passent dessous. Les boucles de retour qui longent un autre flux ou traversent une forme sont retracées, et un libellé posé sur un flux est décalé. **Annuler** rend la disposition d'avant.
 
-![La version à corriger, avec le compteur de la vérification qui signale les erreurs.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-exemple-broken.webp)
+![La version à corriger, avec le compteur de la vérification qui signale les erreurs.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/src/help/img/fr-exemple-broken.webp)
 
 *Les erreurs signalées par la vérification.*
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.5.2). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.3). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

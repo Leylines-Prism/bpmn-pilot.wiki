@@ -6,7 +6,7 @@ A version is a named milestone of a diagram in My diagrams, such as "v1 approved
 
 On a [multi-level map](Multi-level-map-(call-activity)), the **Whole map** box saves the same version on every level at once. Restoring that version brings the whole map back to that day. The [project pack](Open,-import,-export-(XML,-SVG,-PNG,-PDF,-draw.io)#project-pack) carries the versions of each level and gives them back when it is reopened.
 
-![Versions window of the Internal purchase diagram: Version name and Note fields, Whole map box, and two versions, one of them saved on the whole map.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/en-versions.webp)
+![Versions window of the Internal purchase diagram: Version name and Note fields, Whole map box, and two versions, one of them saved on the whole map.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/src/help/img/en-versions.webp)
 
 *Two milestones, one of them on the whole map.*
 
@@ -24,4 +24,4 @@ An agent connected through MCP can also set a milestone before a rework (`save_v
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.2). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.3). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

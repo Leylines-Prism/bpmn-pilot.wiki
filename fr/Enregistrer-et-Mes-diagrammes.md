@@ -1,6 +1,6 @@
 La sauvegarde automatique n'a qu'une place : **Nouveau** ou l'ouverture d'un fichier la remplace. Pour garder plusieurs processus, ouvrez **Mes diagrammes**, nommez votre travail et cliquez sur **Enregistrer**. <kbd>Ctrl</kbd>+<kbd>S</kbd> met à jour l'enregistrement ouvert.
 
-![Fenêtre Mes diagrammes avec deux diagrammes enregistrés dans votre navigateur.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-mes-diagrammes.webp)
+![Fenêtre Mes diagrammes avec deux diagrammes enregistrés dans votre navigateur.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/src/help/img/fr-mes-diagrammes.webp)
 
 *La fenêtre, avec deux diagrammes enregistrés dans votre navigateur.*
 
@@ -18,4 +18,4 @@ La sauvegarde automatique n'a qu'une place : **Nouveau** ou l'ouverture d'un fic
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.5.2). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.3). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

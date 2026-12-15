@@ -9,4 +9,4 @@ BPMN 2.0 editor with a built-in AI co-pilot and an MCP server for your own AI ag
 
 ---
 
-<sub>Generated from the editor's help (v1.5.2). / Généré depuis l'aide de l'éditeur (v1.5.2).</sub>
+<sub>Generated from the editor's help (v1.5.3). / Généré depuis l'aide de l'éditeur (v1.5.3).</sub>

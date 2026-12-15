@@ -25,7 +25,7 @@ By default, the agent draws in an open editor tab. With `docker-compose.headless
 
 If you open the editor meanwhile, a banner says so. **Open** loads the diagram in your tab, and the agent carries on there; without that click, it never touches your diagram. If your tab uses the co-pilot with an API key, the agent stays in the invisible tab: each AI has its own diagram. With the `returnFile` option, `export_diagram` returns the file to the agent.
 
-![Banner at the top of the canvas: The agent is drawing “Agent 2026-11-29 10:10” without an open editor, with an Open button and a cross.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/en-bandeau-agent.webp)
+![Banner at the top of the canvas: The agent is drawing “Agent 2026-11-29 10:10” without an open editor, with an Open button and a cross.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/src/help/img/en-bandeau-agent.webp)
 
 *The banner that announces a diagram drawn without an open editor.*
 
@@ -58,4 +58,4 @@ Installation is described in the [project README](https://github.com/Leylines-Pr
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.2). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.3). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>

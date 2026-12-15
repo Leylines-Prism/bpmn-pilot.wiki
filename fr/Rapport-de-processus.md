@@ -10,14 +10,14 @@ Il signale ce qui manque : passerelles sans question, flux sans réponse, activi
 
 **Analyse du Co-pilote** lui demande une lecture du processus : il lance 100 instances, lit le rapport et enregistre une synthèse (goulots, chemins rares, risques, pistes), reliée aux éléments. L'analyse est gardée dans le fichier .bpmn, et le rapport la présente signée du modèle et datée, à valider. Il prévient si le diagramme a changé depuis.
 
-![Le rapport de processus en PDF depuis le menu Expert, puis ses quatre pages](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/docs/process-report.fr.gif)
+![Le rapport de processus en PDF depuis le menu Expert, puis ses quatre pages](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/docs/process-report.fr.gif)
 
 *Depuis le menu Expert, puis les quatre pages du PDF.*
 
-![Première page du rapport de processus : chiffres clés, diagramme aux éléments entourés de couleur, et tableau des constats en orange et jaune.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/fr-rapport-processus.webp)
+![Première page du rapport de processus : chiffres clés, diagramme aux éléments entourés de couleur, et tableau des constats en orange et jaune.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/src/help/img/fr-rapport-processus.webp)
 
 *Première page du rapport : chiffres clés, diagramme annoté et constats.*
 
 ---
 
-<sub>Page générée depuis l'aide de l'éditeur (v1.5.2). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>
+<sub>Page générée depuis l'aide de l'éditeur (v1.5.3). Toute modification faite ici est remplacée à la release suivante : modifiez `aide.html` dans le dépôt.</sub>

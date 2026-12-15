@@ -2,7 +2,7 @@ To move from the process to the tool that will serve it, an activity's **User st
 
 **User stories by activity** has the co-pilot write them, without touching those already written. It then lists the activities whose need is still unclear.
 
-![Process panel of the task Check the budget in Expert mode: User stories group with two stories and three acceptance criteria.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.2/src/help/img/en-recits-utilisateur.webp)
+![Process panel of the task Check the budget in Expert mode: User stories group with two stories and three acceptance criteria.](https://raw.githubusercontent.com/Leylines-Prism/bpmn-pilot/v1.5.3/src/help/img/en-recits-utilisateur.webp)
 
 *The User stories group of an activity.*
 
@@ -10,4 +10,4 @@ To move from the process to the tool that will serve it, an activity's **User st
 
 ---
 
-<sub>Page generated from the editor's help (v1.5.2). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
+<sub>Page generated from the editor's help (v1.5.3). Changes made here are replaced at the next release: edit `help.html` in the repository.</sub>
